@@ -304,8 +304,11 @@ Astro 欢喜台,https://cdn.qd.je/163189/hxt
 Astro 爱奇艺,https://cdn.qd.je/163189/iqiyi
 AXN Asia Taiwan,http://125.227.210.55:4050/VideoInput/play.ts
 Channel-5,https://cdn.qd.je/163189/ch5
+Channel-5,https://cc.123.rr.kg/163189/ch5
 Channel-8,https://cdn.qd.je/163189/ch8
+Channel-8,https://cc.123.rr.kg/163189/ch8
 Channel-U,https://cdn.qd.je/163189/chu
+Channel-U,https://cc.123.rr.kg/163189/chu
 China Movie Channel,http://103.172.187.30:12000/stream/mytv/null-3/master.m3u8
 China Travel,https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 Discovering China,https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
@@ -318,6 +321,7 @@ HBO Asia Taiwan,http://125.227.210.55:1003/VideoInput/play.ts
 HOY77 TV,http://php.jdshipin.com/TVOD/iptv.php?id=hoytv
 HOY77 TV,http://r.jdshipin.com/sFw4S
 HOY77 TV,https://cdn.qd.je/163189/hoy
+HOY77 TV,https://cc.123.rr.kg/163189/hoy
 HOY77 TV,https://cdn.qd.je/163189/hoy2
 HOY76 Live,https://cdn.qd.je/163189/hoy76
 HOY78 資訊台,https://cdn.qd.je/163189/hoy78
@@ -342,14 +346,17 @@ RTHK 31,https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u
 RTHK 32,https://cdn.qd.je/163189.php?id=rthk32
 RTHK 33,https://cdn.qd.je/163189/rthk33
 TVB Drama,https://cdn.qd.je/163189/tvbd
+TVB Drama,https://cc.123.rr.kg/163189/tvbd
 TVB Plus,http://r.jdshipin.com/ndGgS
 TVB Plus,http://r.jdshipin.com/Nr5jq
 TVB Plus,https://cdn.qd.je/163189/tvbp
 TVB Plus,https://cdn.qd.je/163189/tvbpvtt
 TVB Vietnam,https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8
 TVB1,https://cdn.qd.je/163189/tvb1
+TVB1,https://cc.123.rr.kg/163189//tvb1
 TVBJ1,http://php.jdshipin.com:8880/TVOD/iptv.php?id=j1
 TVBJ1,https://cdn.qd.je/163189/j1
+TVBJ1,https://cc.123.rr.kg/163189/j1
 TVBJ1,https://amg01868-amg01868c6-tvbanywhere-us-4494.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01868-tvbusa-tvbj1-tvbanywhereus/cb563d1d7e6c648d9cd43a78d4f562c0a65928d80b6c852a6ab454876da64607d1e3b680fd358b785d9f01de6a1a0a080361cf12ce3407c3d56aea173e7d11748498ab6baecc4152edc70d2a2bb37a1f51ff1e6389670674d6f15559d36dfb294757bb5d3f5233dfb95db02300ccd2178a7e7f8ab08c633d2f4756ca0909b7a35da0ffe15511d24e9b874d1cd6311cb4a07af3e265caf2d5469949b94cc945c9d1eedc8750c0a4a2599857b872633f23798ace6c81c52fcdb0e3612d88613b1c511af2b591ff4025914f464efdf1caf166f01e94e64fe46133a84e903de25aee3afa51f7bb0ccac2badb510f3da1d25262229fe8a181fe475cd70bc086cceb5a5fbcc939596cec50824c415f91f9d85a88ce01e4d549e4e4336552aa904188d3a180e7b18444ee4fa0afcfab1e6a6f4a2a3fdc20c8f66cdf3a9379b8de2c2f5d4041dff73faf92cf5c316c5691885bc61641ceb1fb82db1d75cd640b48d763d6551669c2201e1f8f4ca9c04906e7270e967b28e86725924beab92fecd5b88f676befaaad28fe6bfcfb18d3e20ba76a4e3f68d7e63a1242160dba8767092337c04af4c3cb93146361bcada294a5523c147700206ae186b629c9de9a477771c057352e701e03e467bc088f5a0f6a5fc81ac0e2086495393239e9b53a624f7e9abac0ebe8edeb748540e0fbd20b0a046c51910e5f6204a3b7894ab33c4e68735e8530694cb90256309affa7debda558e7bf4195154d3046e9cd4d36633f726719d5857bd24cdd8704a99eb83aa68b8b00408066e36b609fd4cf22fbe580c9410a9c9559186a92a14baf1939d115de7ab7d462ddb50f7a764d414cd1c057f051adda94d3149d29a35d060c8d12de98f1b2db670c99fb2432371a1b166f42492e19b6ded961721786d605b60adfda79ff136561650db4f8015a95a6741392217b6eb19fc89ebede0c1df53fcb65c87202ab2561448bd82ee889e3ccfc956a515aaddcc14dbfb2c688c8c2d3367b790a5affc059547e825a9aeb06e5be5378e68df994b0018c6ef034b580b923aa29b5c2b813b3a29d94831f96f5c73586a3c2c956b689044caf7edf0d1e0c9d9ee1e71783b0de29599a9064186514c310714fdda3bb25c52eaaef3a2b9de7233987325a49878ea5d93380e7a0105d8855b2edfe34d7373307f4b4fa0a5e850b1fab645668af7dfd8885990e8b8c3e0f4be4070b8d38d186891c1145a79c622a3d1e4c3b3d91110c62b4652a9213bcb2b6ea2838d855d14f2da923fe9407e9f245aed4c1f0a5ea7737f7a65c46a35fb64b9f2adcdc89f720eb0237fa26c16817ccb5ebf7c6e8c8a0dc9f4f0a6af16aaf499926d496d3d41f612775c406374629866ce5021b5692cb4d8aea0d5b8fd0f90cd4151622261123c40db18c1f2b147ade061c782aa4da0faf5e78e6d6b69ad1f01273bffd1a7489/197/1280x720_2657019/index.m3u8
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8
@@ -357,9 +364,12 @@ TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 TVBS新闻,http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
 TVBS新闻,http://61.221.215.25:8800/hls/9/index.m3u8
 TVB亚洲武侠,https://cdn.qd.je/163189/yzwx
+TVB亚洲武侠,https://cc.123.rr.kg/163189/yzwx
 TVB娱乐新闻台,http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
 TVB娱乐新闻台,https://cdn.qd.je/163189/ylxw
 TVB星河-1,https://cdn.qd.je/163189/tvbxh
+TVB星河-1,https://cc.123.rr.kg/163189/tvbxh
+TVB星河-1,https://cdn6.cc.cd/163189/tvbxh
 TVB星河-2,https://cdn.qd.je/163189/tvbxh2
 TVB星河-2,http://r.jdshipin.com/Voac4
 TVB星河-3,http://php.jdshipin.com/smt.php?id=Xinhe
