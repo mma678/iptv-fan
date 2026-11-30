@@ -6,6 +6,7 @@ CCTV-1,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
 CCTV-1,http://74.91.26.218:82/live/cctv1hd.m3u8
 CCTV-1,https://php.jdshipin.com/TVOD/iptv.php?id=cctv1
 CCTV-1,https://cdn.qd.je/163189/cctv1
+CCTV-1,https://cc.123.rr.kg/163189/cctv1
 CCTV-1,http://223.78.65.165:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-1,http://173.208.212.130:8181/720p/cctv1.m3u8
 CCTV-2,http://107.150.60.122/live/cctv2hd.m3u8
