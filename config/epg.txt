@@ -3,3 +3,4 @@
 http://e.erw.cc/e.xml.gz
 https://epg.aptv.app/pp.xml.gz
 https://epg.aptv.app/xml.gz
+https://github.com/jasonramg/iptv-epg/blob/main/epg/airtel.xml.gz
