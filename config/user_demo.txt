@@ -367,6 +367,7 @@ TVB亚洲武侠,https://cdn.qd.je/163189/yzwx
 TVB亚洲武侠,https://cc.123.rr.kg/163189/yzwx
 TVB娱乐新闻台,http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
 TVB娱乐新闻台,https://cdn.qd.je/163189/ylxw
+TVB娱乐新闻台,https://cc.123.rr.kg/163189/ylxw
 TVB星河-1,https://cdn.qd.je/163189/tvbxh
 TVB星河-1,https://cc.123.rr.kg/163189/tvbxh
 TVB星河-1,https://cdn6.cc.cd/163189/tvbxh
@@ -416,6 +417,7 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 凤凰中文,http://r.jdshipin.com/cCCzW
 凤凰中文,https://7612-5516-affc-d88b.kylintv.tv/live/pxinhd_iphone.m3u8
 凤凰中文,https://cdn.qd.je/163189/fhzw
+凤凰中文,https://cc.123.rr.kg/163189/fhzw
 凤凰电影,http://221.7.175.154:85/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
 凤凰资讯,http://101.35.240.114:88/phenix.php?id=fhzx
 凤凰资讯,http://127.0.0.1:34567/fh/7c96b084-60e1-40a9-89c5-682b994fb680.flv
@@ -424,6 +426,7 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 凤凰资讯,http://php.jdshipin.com/TVOD/iptv.php?id=fhzx2
 凤凰资讯,http://r.jdshipin.com/0Rp07
 凤凰资讯,https://cdn.qd.je/163189/fhzx
+凤凰资讯,https://cc.123.rr.kg/163189/fhzx
 凤凰资讯,https://cdn.qd.je/163189.php?id=fhzx
 凤凰香港,http://101.35.240.114:88/phenix.php?id=fhhk
 凤凰香港,http://127.0.0.1:34567/fh/15e02d92-1698-416c-af2f-3e9a872b4d78.flv
@@ -437,6 +440,7 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 千禧经典台,http://php.jdshipin.com/smt.php?id=Tvbclassic
 华丽翡翠台,http://php.jdshipin.com/TVOD/iptv.php?id=huali2
 华丽翡翠台,https://cdn.qd.je/163189/hlfct
+华丽翡翠台,https://cc.123.rr.kg/163189/hlfct
 华丽翡翠台,https://cdn.qd.je/163189/hlt
 天映经典-1,http://o11.163189.xyz/stream/live/ccm/
 天映经典-1,https://cdn.qd.je/163189/ccm
@@ -451,8 +455,8 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 无线新闻,http://php.jdshipin.com/TVOD/iptv.php?id=wxxw
 无线新闻,http://php.jdshipin.com:8880/smt.php?id=inews_twn
 无线新闻,http://r.jdshipin.com/CkuBd
-无线新闻,https://cdn.qd.je/163189/wxxw
 无线新闻,https://cdn.qd.je/163189/wxxwt
+无线新闻,https://cc.123.rr.kg/163189/wxxwt
 无线新闻,https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
 无线新闻,https://php.946985.filegear-sg.me/tvbnews.php?id=c
 无线新闻,https://php.946985.filegear-sg.me/tvbnews.php?id=inews
@@ -463,6 +467,7 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 明珠台,http://r.jdshipin.com/jUx8K
 明珠台,http://r.jdshipin.com/ZQ4kN
 明珠台,https://cdn.qd.je/163189/mzt
+明珠台,https://cc.123.rr.kg/163189/mzt
 明珠台,https://cdn.qd.je/163189/mztvtt
 明珠剧集台,https://amg01868-tvb-amg01868c1-tvbanywhere-us-1782.playouts.now.amagi.tv/ts-us-w2-n1/playlist/amg01868-tvbusa-tvbpearldrama-tvbanywhereus/cb563d1d7e6c648d9cd43a78d4f562c0a65928d80b6c852a6ab454876da64607d1e3b680fd358b785d9f01de6a1a0a080361cf12ce3407c3d56aea173e7d11748498ab6baecc4152edc70d2a2bb37a1f51ff1e6389670674d6f15559d36dfb294757bc5a3f52378cec08b02300ccd1178a7e7f8ab08f336c7c470e990958b1f10fa2feb45e10d2459b874d1cd63116b5a07df3e977c8f1a723eb31e3159561fffffa99e92fd3d2d27dfd02f43d0a5d1d70988b7ce1a637dbe1be4c0fb5520d793374cd86aea43c56e346474fb6e8b9d60f9828f9a001b5480ae17ef22185349925ab19b7de4cb5a3bfd3473355ceae79317099d48cdcaa0461e72291d2e8d960329df3027144cc52d52d2f3d9c8fbb7eeaf831b3800aa691563017e4b469a6c7cee988b18959d221c3c386e9572d557816038859ad9723ce3cd47cb5d34951362b45a9891bcd96ab385a0674afb0638e6071dcda8f90910649a00a7361c045f07c2d58f16e1416832cfd897279885464ef5906ce6b10b27ddd9f09db93e6bf7a51d9dfc351b16effa535dcf70fac1f50336888d31c6f7a625cfdcb5b3f3013bb2d657857830d6b35dfb5a0cbce5a2c023d5761188af6e263e9f6aa4b3337b19ea2fd166a7ab80bc47dd740680d2bdb17d0ad7314cf66736b8e2f582cd9a96d6cf101a5f6b3dc86fc1634e9018f713642b036172f6dd2f9ae51f43b4a797567706e0e739008404be699c8aaccce3e8ed453a336661b74d6b039754903232d5ac0d05fde50b4c746f9839c0897af9f041fd46af34f40d790fb69fbe68e881d5fc1fa074837c69301cc6128c118cc64d9842096e0277376567741cc8a5be84cf98ecab54cb418ed1e5330ba02fef6849ed97c5feb9d4b49422f5c057a5479344cf59ae26d0e7fe3ab34a43ac2ee46a2565b2335248fd354bee77884d22453fa8b06f36dd203098d27d770dbb36a00/114/1280x720_3000140/index.m3u8
 永夜星河,https://live.ottiptv.cc/huya/23734169
@@ -491,14 +496,22 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 翡翠台,https://cdn.qd.je/163189/jade
 翡翠台,https://cdn.qd.je/163189/jade2
 翡翠台4K,https://cdn.qd.je/163189/fct4k
+翡翠台4K,https://cc.123.rr.kg/163189/fct4k
 香港卫视,http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
 龍祥時代電影台,http://31.43.191.125:8080/vip6821768502490/6c17bae55394/34825
+龍華偶像台,https://cc.123.rr.kg/163189/lhox
 龍華偶像台,https://cdn.qd.je/163189/lhox
+龍華卡通台,https://cc.123.rr.kg/163189/lhkt
 龍華卡通台,https://cdn.qd.je/163189/lhkt
+龍華戲劇台,https://cc.123.rr.kg/163189/lhxj
 龍華戲劇台,https://cdn.qd.je/163189/lhxj
+龍華日韓台,https://cc.123.rr.kg/163189/lhrh
 龍華日韓台,https://cdn.qd.je/163189/lhrh
+龍華洋片台,https://cc.123.rr.kg/163189/lhyp
 龍華洋片台,https://cdn.qd.je/163189/lhyp
+龍華經典台,https://cc.123.rr.kg/163189/lhjd
 龍華經典台,https://cdn.qd.je/163189/lhjd
+龍華電影台,https://cc.123.rr.kg/163189/lhdy
 龍華電影台,https://cdn.qd.je/163189/lhdy
 
 🇨🇦Canada,#genre#
