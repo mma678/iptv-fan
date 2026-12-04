@@ -299,9 +299,17 @@ Arirang,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch
 Arirang,https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 Asian Drama,http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
 Astro AEC,https://cdn.qd.je/163189/aec
+ASTRO AEC,http://tv.cloudcdn.me:80/live.ts?channelId=132479&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+Astro AEC,http://50.7.233.114:8278/AEC/playlist.m3u8
 Astro AOD,https://cdn.qd.je/163189/aod
+Astro AOD,http://tv.cloudcdn.me:80/live.ts?channelId=132147&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+Astro AOD,https://cdn3.indevs.in/stream/live/aod/
 Astro 欢喜台,https://cdn.qd.je/163189/hxt
+Astro 欢喜台,https://cdn3.indevs.in/stream/live/hxt/
 Astro 爱奇艺,https://cdn.qd.je/163189/iqiyi
+Astro 爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
+Astro 爱奇艺,http://50.7.233.114:8278/Qiyi/playlist.m3u8
+ASTRO PREMIER LEAGUE 1,http://tv.cloudcdn.me:80/live.ts?channelId=93739&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 ASTRO PREMIER LEAGUE 2,http://tv.cloudcdn.me:80/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 AXN Asia Taiwan,http://125.227.210.55:4050/VideoInput/play.ts
 Channel-5,https://cdn.qd.je/163189/ch5
@@ -369,6 +377,7 @@ TVBS新闻,http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
 TVBS新闻,http://61.221.215.25:8800/hls/9/index.m3u8
 TVB亚洲武侠,https://cdn.qd.je/163189/yzwx
 TVB亚洲武侠,https://cc.123.rr.kg/163189/yzwx
+TVB亚洲武侠,https://cdn6.cc.cd/163189/yzwx
 TVB娱乐新闻台,http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
 TVB娱乐新闻台,https://cdn.qd.je/163189/ylxw
 TVB娱乐新闻台,https://cc.123.rr.kg/163189/ylxw
@@ -454,6 +463,8 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 天映频道(新加坡),https://cdn.qd.je/163189/typd
 天映频道(马来西亚),https://cdn.qd.je/163189/typd2
 天映频道(马来西亚),http://50.7.233.114:8278/ctv18_twn/playlist.m3u8
+天映频道(马来西亚),https://cdn3.indevs.in/stream/live/typd/
+天映频道(马来西亚),http://tv.cloudcdn.me:80/live.ts?channelId=93754&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 寰宇新闻,http://222.128.55.152:9080/live/hy.m3u8
 寰宇新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
 寰宇新闻,http://50.7.233.114:8278/huanyuxinwen_twn/playlist.m3u8
