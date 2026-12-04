@@ -302,6 +302,7 @@ Astro AEC,https://cdn.qd.je/163189/aec
 Astro AOD,https://cdn.qd.je/163189/aod
 Astro 欢喜台,https://cdn.qd.je/163189/hxt
 Astro 爱奇艺,https://cdn.qd.je/163189/iqiyi
+ASTRO PREMIER LEAGUE 2,http://tv.cloudcdn.me:80/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 AXN Asia Taiwan,http://125.227.210.55:4050/VideoInput/play.ts
 Channel-5,https://cdn.qd.je/163189/ch5
 Channel-5,https://cc.123.rr.kg/163189/ch5
