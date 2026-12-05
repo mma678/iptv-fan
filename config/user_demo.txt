@@ -304,6 +304,8 @@ Astro AEC,http://50.7.233.114:8278/AEC/playlist.m3u8
 Astro AOD,https://cdn.qd.je/163189/aod
 Astro AOD,http://tv.cloudcdn.me:80/live.ts?channelId=132147&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 Astro AOD,https://cdn3.indevs.in/stream/live/aod/
+Astro AOD,http://50.7.233.114:8278/Aodhd/playlist.m3u8
+Astro 欢喜台,http://50.7.233.114:8278/Huahee/playlist.m3u8
 Astro 欢喜台,https://cdn.qd.je/163189/hxt
 Astro 欢喜台,https://cdn3.indevs.in/stream/live/hxt/
 Astro 爱奇艺,https://cdn.qd.je/163189/iqiyi
@@ -403,6 +405,7 @@ ViuTV,https://10.fast.hidns.vip/163189/viu/
 ViuTV,https://cdn.qd.je/163189/viu
 ViuTV6,https://cdn.qd.je/163189/viu6
 美亚电影,http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
+纬来电影,http://50.7.233.114:8278/videolandmovie/playlist.m3u8
 三立戲劇,http://61.221.215.25:8800/hls/41/index.m3u8
 三立新闻,https://epg.pw/stream/6b49e3faa38adda85abab446f032dc1e686baa0760a9cfa66e2df8fd6fe3b445.m3u8
 三立新闻,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8
