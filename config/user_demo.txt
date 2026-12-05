@@ -311,6 +311,9 @@ Astro 欢喜台,https://cdn3.indevs.in/stream/live/hxt/
 Astro 爱奇艺,https://cdn.qd.je/163189/iqiyi
 Astro 爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
 Astro 爱奇艺,http://50.7.233.114:8278/Qiyi/playlist.m3u8
+ASTRO SPORTS PLUS,http://tv.cloudcdn.me:80/live.ts?channelId=133122&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+ASTRO BADMINTON 1,http://tv.cloudcdn.me:80/live.ts?channelId=133049&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+ASTRO BADMINTON 2,http://tv.cloudcdn.me:80/live.ts?channelId=133050&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 ASTRO PREMIER LEAGUE 1,http://tv.cloudcdn.me:80/live.ts?channelId=93739&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 ASTRO PREMIER LEAGUE 2,http://tv.cloudcdn.me:80/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 Astro QJ,http://50.7.233.114:8278/Quanjia/playlist.m3u8
@@ -364,6 +367,7 @@ RTHK 32,https://cdn.qd.je/163189.php?id=rthk32
 RTHK 33,https://cdn.qd.je/163189/rthk33
 TVB Drama,https://cdn.qd.je/163189/tvbd
 TVB Drama,https://cc.123.rr.kg/163189/tvbd
+TVB Drama,https://amg01868-amg01868c5-tvbanywhere-us-4493.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbdrama-tvbanywhereus/playlist.m3u8
 TVB Plus,http://r.jdshipin.com/ndGgS
 TVB Plus,http://r.jdshipin.com/Nr5jq
 TVB Plus,https://cdn.qd.je/163189/tvbp
@@ -411,16 +415,20 @@ VitTV6,http://50.7.233.114:8278/viusix_twn/playlist.m3u8
 美亚电影,http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
 纬来电影,http://50.7.233.114:8278/videolandmovie/playlist.m3u8
 三立戲劇,http://61.221.215.25:8800/hls/41/index.m3u8
+三立国际,http://mtayeh.ottb.xyz/live/774710333494/659822672281/59163.ts
 三立新闻,https://epg.pw/stream/6b49e3faa38adda85abab446f032dc1e686baa0760a9cfa66e2df8fd6fe3b445.m3u8
 三立新闻,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8
 东森洋片,http://31.43.191.125:8080/vip6821768502490/6c17bae55394/34904
 东森洋片,https://hls-gateway.vpstv.net/streams/476997.m3u8
 东森洋片,http://50.7.233.114:8278/ettvwestern/playlist.m3u8
 东森财经,http://50.7.233.114:8278/ettvcaijing_twn/playlist.m3u8
+东森财经,http://mtayeh.ottb.xyz/live/774710333494/659822672281/59158.ts
+东森美洲,http://mtayeh.ottb.xyz/live/774710333494/659822672281/59159.ts
 东森美洲,http://38.64.72.148/hls/modn/list/2015/chunklist0.m3u8
 东森美洲,http://38.64.72.148/hls/modn/list/2015/playlist.m3u8
 东森超视,http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
 东森幼幼,http://50.7.233.114:8278/yoyo_twn/playlist.m3u8
+东森幼幼,http://mtayeh.ottb.xyz/live/774710333494/659822672281/59169.ts
 中天新聞,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 中天新聞,http://222.128.55.152:9080/live/fc.m3u8
 中天亚洲,http://50.7.233.114:8278/ctiasia_twn/playlist.m3u8
