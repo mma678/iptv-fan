@@ -313,6 +313,7 @@ Astro 爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
 Astro 爱奇艺,http://50.7.233.114:8278/Qiyi/playlist.m3u8
 ASTRO PREMIER LEAGUE 1,http://tv.cloudcdn.me:80/live.ts?channelId=93739&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 ASTRO PREMIER LEAGUE 2,http://tv.cloudcdn.me:80/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+Astro QJ,http://50.7.233.114:8278/Quanjia/playlist.m3u8
 ASTRO QJ,http://tv.cloudcdn.me:80/live.ts?channelId=133055&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 AXN Asia Taiwan,http://125.227.210.55:4050/VideoInput/play.ts
 Channel-5,http://50.7.233.114:8278/Channel5HD/playlist.m3u8
