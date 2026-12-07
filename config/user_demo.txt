@@ -404,6 +404,7 @@ TVB星河-3,http://php.jdshipin.com/TVOD/iptv.php?id=xinghe
 TVB星河-3,http://php.jdshipin.com:8880/smt.php?id=Xinhe
 TVB星河-3,http://r.jdshipin.com/sXuuD
 TVB星河-3,https://cdn.qd.je/163189/xinghe
+TV Chosun,http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
 ViuTV,http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 ViuTV,http://php.jdshipin.com/TVOD/iptv.php?id=viutv2
 ViuTV,http://r.jdshipin.com/TcKr2
@@ -638,7 +639,6 @@ CNN Asia,https://jmp2.uk/stvp-ESBD190000137
 Comedy Central,http://4.30.180.36:8420/comedycentral/index.m3u8?token=test
 Comedy Central,https://jmp2.uk/plu-64f8a408bd341e000818fcda.m3u8
 Crime + Investigation,http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8
-DD Sports,https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 DocuBay TV,https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8
 Documentary+,https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
 DW,https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
@@ -709,7 +709,6 @@ Tastemade,https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8
 TRT World,https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
 TRT World,https://tv-trtworld.medya.trt.com.tr/master.m3u8
 True History,https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8
-TV Chosun,http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
 TVS Hollywood History,https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8
 VH1,http://4.30.180.36:8420/vh1/index.m3u8?token=test
 WaterBear,https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8
@@ -777,12 +776,13 @@ DAZN DE 1,http://tv.cloudcdn.me:80/live.ts?channelId=125424&uid=10223&deviceMac=
 DAZN DE 2,http://tv.cloudcdn.me:80/live.ts?channelId=125425&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 DAZN EN 1,http://tv.cloudcdn.me:80/live.ts?channelId=125435&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 DAZN CHAMPIONSHIP,http://tv.cloudcdn.me:80/live.ts?channelId=132806&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+DD Sports,https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 ESPN 1,http://tv.cloudcdn.me:80/live.ts?channelId=128704&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 ESPN 2,http://tv.cloudcdn.me:80/live.ts?channelId=271&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 ESPN 3,http://tv.cloudcdn.me:80/live.ts?channelId=132808&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+ESPN 4,http://181.78.197.59:8000/play/a07n/index.m3u8
 ESPNNews,http://41.205.93.154/ESPNNEWS/index.m3u8
 ESPN,http://181.78.197.59:8000/play/a07z/index.m3u8
-ESPN 4,http://181.78.197.59:8000/play/a07n/index.m3u8
 FIFA+,https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
 FIFA+,https://jmp2.uk/plu-660c29b5aec9680008f5b4a4.m3u8
 FIFA+ Women,https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8
