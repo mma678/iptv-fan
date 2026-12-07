@@ -301,15 +301,16 @@ Arirang,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch
 Arirang,https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 Asian Drama,http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
 Astro AEC,https://cdn.qd.je/163189/aec
+Astro AEC,https://cdn3.indevs.in/stream/live/aec/
 ASTRO AEC,http://tv.cloudcdn.me:80/live.ts?channelId=132479&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 Astro AEC,http://50.7.233.114:8278/AEC/playlist.m3u8
 Astro AOD,https://cdn.qd.je/163189/aod
 Astro AOD,http://tv.cloudcdn.me:80/live.ts?channelId=132147&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 Astro AOD,https://cdn3.indevs.in/stream/live/aod/
 Astro AOD,http://50.7.233.114:8278/Aodhd/playlist.m3u8
-Astro 欢喜台,http://50.7.233.114:8278/Huahee/playlist.m3u8
 Astro 欢喜台,https://cdn.qd.je/163189/hxt
 Astro 欢喜台,https://cdn3.indevs.in/stream/live/hxt/
+Astro 欢喜台,http://50.7.233.114:8278/Huahee/playlist.m3u8
 Astro 爱奇艺,https://cdn.qd.je/163189/iqiyi
 Astro 爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
 Astro 爱奇艺,http://50.7.233.114:8278/Qiyi/playlist.m3u8
