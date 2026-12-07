@@ -716,26 +716,6 @@ WaterBear,https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/pl
 WildEarth,https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
 WildEarth,https://wildearth-plex.amagi.tv/masterR1080p.m3u8
 
-🏛经典剧场,#genre#
-笑傲江湖,https://live.ottiptv.cc/huya/26355790
-笑傲江湖,https://live.metshop.top/huya/23865142
-天龙八部,https://live.ottiptv.cc/huya/20985816
-天龙八部,https://live.ottiptv.cc/yy/1351814644
-鹿鼎记,https://live.ottiptv.cc/yy/28265277
-仙剑奇侠传,https://live.ottiptv.cc/yy/1382749903
-西游记,http://173.208.234.146/live/vlxyj.m3u8
-西游记,https://live.ottiptv.cc/huya/26355861
-西游记,http://live.ottiptv.cc/huya/20985836
-西游记,https://lbds.us.ci/26355861
-三国演义,https://live.ottiptv.cc/huya/11602081
-水浒传,http://173.208.234.146/live/vlshz.m3u8
-水浒传,http://live.ottiptv.cc/huya/26355860
-水浒传,https://live.ottiptv.cc/yy/1353873252
-新白娘子传奇,https://live.ottiptv.cc/yy/1354490667
-封神榜,https://live.metshop.top/huya/29465849
-闯关东,http://173.208.234.146/live/lbchuangguandong.m3u8
-射雕英雄传,https://live.metshop.top/huya/23824164
-
 🧸Cartoon动画,#genre#
 CBC Kids Channel,https://amagi-streams.akamaized.net/hls/live/2120483/cbckids/master.m3u8
 Cartoon Network Asia,https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
@@ -853,3 +833,23 @@ TSN 5,http://tv.cloudcdn.me:80/live.ts?channelId=28965&uid=10223&deviceMac=00:1A
 Women's Sports Network,https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8
 Red Bull TV,https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8
 Red Bull TV,https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+
+🏛经典剧场,#genre#
+笑傲江湖,https://live.ottiptv.cc/huya/26355790
+笑傲江湖,https://live.metshop.top/huya/23865142
+天龙八部,https://live.ottiptv.cc/huya/20985816
+天龙八部,https://live.ottiptv.cc/yy/1351814644
+鹿鼎记,https://live.ottiptv.cc/yy/28265277
+仙剑奇侠传,https://live.ottiptv.cc/yy/1382749903
+西游记,http://173.208.234.146/live/vlxyj.m3u8
+西游记,https://live.ottiptv.cc/huya/26355861
+西游记,http://live.ottiptv.cc/huya/20985836
+西游记,https://lbds.us.ci/26355861
+三国演义,https://live.ottiptv.cc/huya/11602081
+水浒传,http://173.208.234.146/live/vlshz.m3u8
+水浒传,http://live.ottiptv.cc/huya/26355860
+水浒传,https://live.ottiptv.cc/yy/1353873252
+新白娘子传奇,https://live.ottiptv.cc/yy/1354490667
+封神榜,https://live.metshop.top/huya/29465849
+闯关东,http://173.208.234.146/live/lbchuangguandong.m3u8
+射雕英雄传,https://live.metshop.top/huya/23824164
