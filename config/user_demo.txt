@@ -303,29 +303,22 @@ Asian Drama,http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
 Astro AEC,https://cdn.qd.je/163189/aec
 Astro AEC,https://cdn3.indevs.in/stream/live/aec/
 ASTRO AEC,http://tv.cloudcdn.me:80/live.ts?channelId=132479&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
-Astro AEC,http://50.7.233.114:8278/AEC/playlist.m3u8
 Astro AOD,https://cdn.qd.je/163189/aod
 Astro AOD,http://tv.cloudcdn.me:80/live.ts?channelId=132147&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 Astro AOD,https://cdn3.indevs.in/stream/live/aod/
-Astro AOD,http://50.7.233.114:8278/Aodhd/playlist.m3u8
 Astro 欢喜台,https://cdn.qd.je/163189/hxt
 Astro 欢喜台,https://cdn3.indevs.in/stream/live/hxt/
-Astro 欢喜台,http://50.7.233.114:8278/Huahee/playlist.m3u8
 Astro 爱奇艺,https://cdn.qd.je/163189/iqiyi
 Astro 爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
-Astro 爱奇艺,http://50.7.233.114:8278/Qiyi/playlist.m3u8
-Astro QJ,http://50.7.233.114:8278/Quanjia/playlist.m3u8
+Astro FAM Times,http://31.43.191.125:8080/restream/restream/34572
 ASTRO QJ,http://tv.cloudcdn.me:80/live.ts?channelId=133055&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 AXN Asia Taiwan,http://125.227.210.55:4050/VideoInput/play.ts
-Channel-5,http://50.7.233.114:8278/Channel5HD/playlist.m3u8
 Channel-5,https://cdn.qd.je/163189/ch5
 Channel-5,https://cc.123.rr.kg/163189/ch5
 Channel-8,https://cdn.qd.je/163189/ch8
 Channel-8,https://cc.123.rr.kg/163189/ch8
-Channel-8,http://50.7.233.114:8278/Channel8HD/playlist.m3u8
 Channel-U,https://cdn.qd.je/163189/chu
 Channel-U,https://cc.123.rr.kg/163189/chu
-Channel-U,http://50.7.233.114:8278/ChannelU/playlist.m3u8
 China Movie Channel,http://103.172.187.30:12000/stream/mytv/null-3/master.m3u8
 China Travel,https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 Discovering China,https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
@@ -342,7 +335,6 @@ HOY77 TV,https://cc.123.rr.kg/163189/hoy
 HOY77 TV,https://cdn.qd.je/163189/hoy2
 HOY76 Live,https://cdn.qd.je/163189/hoy76
 HOY78 資訊台,https://cdn.qd.je/163189/hoy78
-HOY78 資訊台,http://50.7.233.114:8278/hoycaijing_twn/playlist.m3u8
 JOJG-DTV,https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8
 KBS Joy,https://xykt-fix.github.io/flv/KJ_W.m3u8
 KBS World,https://stream8.cinerama.uz/1448/playlist.m3u8
@@ -379,12 +371,10 @@ TVBJ1,https://cdn.qd.je/163189/j1
 TVBJ1,https://cc.123.rr.kg/163189/j1
 TVBJ1,http://mtayeh.ottb.xyz/live/774710333494/659822672281/58588.ts
 TVBJ1,https://amg01868-amg01868c6-tvbanywhere-us-4494.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01868-tvbusa-tvbj1-tvbanywhereus/cb563d1d7e6c648d9cd43a78d4f562c0a65928d80b6c852a6ab454876da64607d1e3b680fd358b785d9f01de6a1a0a080361cf12ce3407c3d56aea173e7d11748498ab6baecc4152edc70d2a2bb37a1f51ff1e6389670674d6f15559d36dfb294757bb5d3f5233dfb95db02300ccd2178a7e7f8ab08c633d2f4756ca0909b7a35da0ffe15511d24e9b874d1cd6311cb4a07af3e265caf2d5469949b94cc945c9d1eedc8750c0a4a2599857b872633f23798ace6c81c52fcdb0e3612d88613b1c511af2b591ff4025914f464efdf1caf166f01e94e64fe46133a84e903de25aee3afa51f7bb0ccac2badb510f3da1d25262229fe8a181fe475cd70bc086cceb5a5fbcc939596cec50824c415f91f9d85a88ce01e4d549e4e4336552aa904188d3a180e7b18444ee4fa0afcfab1e6a6f4a2a3fdc20c8f66cdf3a9379b8de2c2f5d4041dff73faf92cf5c316c5691885bc61641ceb1fb82db1d75cd640b48d763d6551669c2201e1f8f4ca9c04906e7270e967b28e86725924beab92fecd5b88f676befaaad28fe6bfcfb18d3e20ba76a4e3f68d7e63a1242160dba8767092337c04af4c3cb93146361bcada294a5523c147700206ae186b629c9de9a477771c057352e701e03e467bc088f5a0f6a5fc81ac0e2086495393239e9b53a624f7e9abac0ebe8edeb748540e0fbd20b0a046c51910e5f6204a3b7894ab33c4e68735e8530694cb90256309affa7debda558e7bf4195154d3046e9cd4d36633f726719d5857bd24cdd8704a99eb83aa68b8b00408066e36b609fd4cf22fbe580c9410a9c9559186a92a14baf1939d115de7ab7d462ddb50f7a764d414cd1c057f051adda94d3149d29a35d060c8d12de98f1b2db670c99fb2432371a1b166f42492e19b6ded961721786d605b60adfda79ff136561650db4f8015a95a6741392217b6eb19fc89ebede0c1df53fcb65c87202ab2561448bd82ee889e3ccfc956a515aaddcc14dbfb2c688c8c2d3367b790a5affc059547e825a9aeb06e5be5378e68df994b0018c6ef034b580b923aa29b5c2b813b3a29d94831f96f5c73586a3c2c956b689044caf7edf0d1e0c9d9ee1e71783b0de29599a9064186514c310714fdda3bb25c52eaaef3a2b9de7233987325a49878ea5d93380e7a0105d8855b2edfe34d7373307f4b4fa0a5e850b1fab645668af7dfd8885990e8b8c3e0f4be4070b8d38d186891c1145a79c622a3d1e4c3b3d91110c62b4652a9213bcb2b6ea2838d855d14f2da923fe9407e9f245aed4c1f0a5ea7737f7a65c46a35fb64b9f2adcdc89f720eb0237fa26c16817ccb5ebf7c6e8c8a0dc9f4f0a6af16aaf499926d496d3d41f612775c406374629866ce5021b5692cb4d8aea0d5b8fd0f90cd4151622261123c40db18c1f2b147ade061c782aa4da0faf5e78e6d6b69ad1f01273bffd1a7489/197/1280x720_2657019/index.m3u8
-TVBS,http://50.7.233.114:8278/tvbs/playlist.m3u8
 TVBE,http://mtayeh.ottb.xyz/live/774710333494/659822672281/58593.ts
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-TVBS亚洲,http://50.7.233.114:8278/Tvbasia/playlist.m3u8
 TVBS亚洲,http://tv.cloudcdn.me:80/live.ts?channelId=132170&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 TVBS新闻,http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
 TVBS新闻,http://61.221.215.25:8800/hls/9/index.m3u8
@@ -412,35 +402,24 @@ ViuTV,http://r.jdshipin.com/vSJvl
 ViuTV,https://10.fast.hidns.vip/163189/viu/
 ViuTV,https://cdn.qd.je/163189/viu
 ViuTV6,https://cdn.qd.je/163189/viu6
-ViuTV6,http://50.7.233.114:8278/viusix_twn/playlist.m3u8
-美亚电影,http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
-纬来电影,http://50.7.233.114:8278/videolandmovie/playlist.m3u8
 三立戲劇,http://61.221.215.25:8800/hls/41/index.m3u8
 三立国际,http://mtayeh.ottb.xyz/live/774710333494/659822672281/59163.ts
 三立新闻,https://epg.pw/stream/6b49e3faa38adda85abab446f032dc1e686baa0760a9cfa66e2df8fd6fe3b445.m3u8
 三立新闻,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8
 东森洋片,http://31.43.191.125:8080/vip6821768502490/6c17bae55394/34904
 东森洋片,https://hls-gateway.vpstv.net/streams/476997.m3u8
-东森洋片,http://50.7.233.114:8278/ettvwestern/playlist.m3u8
-东森财经,http://50.7.233.114:8278/ettvcaijing_twn/playlist.m3u8
 东森财经,http://mtayeh.ottb.xyz/live/774710333494/659822672281/59158.ts
 东森美洲,http://mtayeh.ottb.xyz/live/774710333494/659822672281/59159.ts
 东森美洲,http://38.64.72.148/hls/modn/list/2015/chunklist0.m3u8
 东森美洲,http://38.64.72.148/hls/modn/list/2015/playlist.m3u8
 东森超视,http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
-东森幼幼,http://50.7.233.114:8278/yoyo_twn/playlist.m3u8
-东森幼幼,http://mtayeh.ottb.xyz/live/774710333494/659822672281/59169.ts
 中天新聞,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 中天新聞,http://222.128.55.152:9080/live/fc.m3u8
-中天亚洲,http://50.7.233.114:8278/ctiasia_twn/playlist.m3u8
-中视新闻,http://50.7.233.114:8278/zhongshinews_twn/playlist.m3u8
 中视经典,http://167.88.62.43:64008/0.ts
-非凡新闻,http://50.7.233.114:8278/feifannews_twn/playlist.m3u8
 台視新聞,http://222.128.55.152:9080/live/ts.m3u8
 台視新聞,http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8
 台視新聞,http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
 台視新聞,http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
-民视台湾,http://50.7.233.114:8278/ftvhd_taiwan/playlist.m3u8
 民視新聞,http://38.64.72.148/hls/modn/list/4012/chunklist0.m3u8
 民視新聞,http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
 民視新聞,http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
@@ -481,19 +460,17 @@ ViuTV6,http://50.7.233.114:8278/viusix_twn/playlist.m3u8
 华丽翡翠台,https://cdn.qd.je/163189/hlt
 天映经典-1,https://cdn.qd.je/163189/ccm
 天映经典-1,http://o11.163189.xyz/stream/live/ccm/
-天映经典-2,http://50.7.233.114:8278/Celestial2/playlist.m3u8
 天映经典-2,https://cdn3.indevs.in/stream/live/ccm/
 天映经典-2,https://cdn.qd.je/163189/ccm2
 天映经典-2,http://php.jdshipin.com:8880/smt.php?id=Celestial2
 天映经典-2,https://php.jdshipin.com:2096/smt.php?id=Celestial2
 天映频道(新加坡),https://cdn.qd.je/163189/typd
 天映频道(马来西亚),https://cdn.qd.je/163189/typd2
-天映频道(马来西亚),http://50.7.233.114:8278/ctv18_twn/playlist.m3u8
 天映频道(马来西亚),https://cdn3.indevs.in/stream/live/typd/
+天映频道(马来西亚),http://31.43.191.125:8080/restream/restream/34674
 天映频道(马来西亚),http://tv.cloudcdn.me:80/live.ts?channelId=93754&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 寰宇新闻,http://222.128.55.152:9080/live/hy.m3u8
 寰宇新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
-寰宇新闻,http://50.7.233.114:8278/huanyuxinwen_twn/playlist.m3u8
 无线新闻,http://php.jdshipin.com/TVOD/iptv.php?id=wxxw
 无线新闻,http://php.jdshipin.com:8880/smt.php?id=inews_twn
 无线新闻,http://r.jdshipin.com/CkuBd
@@ -737,6 +714,7 @@ TVOKids,https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/e
 Tiny Pop,https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
 Toonami Aftermath East,http://api.toonamiaftermath.com:3000/est/playlist.m3u8
 浙江少儿频道,rtmp://splay-qukan.cztv.com/live/1792055184232041?auth_key=1886663369-8067bfcb3c684fe98dc7e8ab4b018582-0-3adb461e15e39f56e7a75b9b7f80377d
+Yoyo TV,http://mtayeh.ottb.xyz/live/774710333494/659822672281/59169.ts
 卡酷少儿,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btvkk
 卡酷少儿,http://198.204.228.26/live/btvkk.m3u8
 卡酷少儿,http://192.151.150.154/live/btvkk.m3u8
