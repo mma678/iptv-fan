@@ -305,7 +305,7 @@ Arirang,https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch
 Asian Drama,http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
 Astro AEC,https://cdn.qd.je/163189/aec
 Astro AEC,https://cdn3.indevs.in/stream/live/aec/
-ASTRO AEC,http://tv.cloudcdn.me:80/live.ts?channelId=132479&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+Astro AEC,http://tv.cloudcdn.me:80/live.ts?channelId=132479&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 Astro AOD,https://cdn.qd.je/163189/aod
 Astro AOD,http://tv.cloudcdn.me:80/live.ts?channelId=132147&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 Astro AOD,https://cdn3.indevs.in/stream/live/aod/
