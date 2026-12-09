@@ -310,11 +310,11 @@ Astro AEC,https://cdn3.indevs.in/stream/live/aec/
 Astro AEC,http://cdn5.163189.xyz/163189/aec
 Astro AEC,http://tv.cloudcdn.me:80/live.ts?channelId=132479&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 Astro AOD,https://cdn.qd.je/163189/aod
-Astro AOD,http://tv.cloudcdn.me:80/live.ts?channelId=132147&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 Astro AOD,https://cdn3.indevs.in/stream/live/aod/
 Astro AOD,http://cdn5.163189.xyz/163189/aod
 Astro AOD,http://php.jdshipin.com/TVOD/iptv.php?id=aod
 Astro AOD,http://php.jdshipin.com:8880/TVOD/iptv.php?id=aod
+Astro AOD,http://tv.cloudcdn.me:80/live.ts?channelId=132147&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 Astro 欢喜台,https://cdn.qd.je/163189/hxt
 Astro 欢喜台,https://cdn3.indevs.in/stream/live/hxt/
 Astro 欢喜台,http://cdn5.163189.xyz/163189/hxt
@@ -323,6 +323,7 @@ Astro 爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
 Astro 爱奇艺,http://cdn5.163189.xyz/163189/iqiyi
 Astro FAM Times,http://31.43.191.125:8080/restream/restream/34572
 ASTRO QJ,http://tv.cloudcdn.me:80/live.ts?channelId=133055&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+Astro QJ,https://cdn3.indevs.in/stream/live/qj/
 AXN Asia Taiwan,http://125.227.210.55:4050/VideoInput/play.ts
 Channel-5,https://cdn.qd.je/163189/ch5
 Channel-5,https://cc.123.rr.kg/163189/ch5
