@@ -374,6 +374,7 @@ RTHK 32,https://cdn.qd.je/163189.php?id=rthk32
 RTHK 33,https://cdn.qd.je/163189/rthk33
 TVB Drama,https://cdn.qd.je/163189/tvbd
 TVB Drama,https://cc.123.rr.kg/163189/tvbd
+TVB Drama,http://cdn5.163189.xyz/163189/tvbd
 TVB Drama,http://mtayeh.ottb.xyz/live/774710333494/659822672281/58591.ts
 TVB Drama,https://amg01868-amg01868c5-tvbanywhere-us-4493.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbdrama-tvbanywhereus/playlist.m3u8
 TVB Plus,http://r.jdshipin.com/ndGgS
@@ -476,14 +477,12 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 华丽翡翠台,https://cdn.qd.je/163189/hlfct
 华丽翡翠台,https://cc.123.rr.kg/163189/hlfct
 华丽翡翠台,https://cdn.qd.je/163189/hlt
-天映经典-1,https://cdn.qd.je/163189/ccm
-天映经典-1,http://o11.163189.xyz/stream/live/ccm/
+黄金华剧,http://cdn5.163189.xyz/163189/hjhjt
 天映经典-2,https://cdn3.indevs.in/stream/live/ccm/
 天映经典-2,https://cdn.qd.je/163189/ccm2
-天映经典-2,http://php.jdshipin.com:8880/smt.php?id=Celestial2
-天映经典-2,https://php.jdshipin.com:2096/smt.php?id=Celestial2
-天映频道(新加坡),https://cdn.qd.je/163189/typd
+天映经典-2,http://cdn5.163189.xyz/163189/ccm2
 天映频道(马来西亚),https://cdn.qd.je/163189/typd2
+天映频道(马来西亚),http://cdn5.163189.xyz/163189/typd2
 天映频道(马来西亚),https://cdn3.indevs.in/stream/live/typd/
 天映频道(马来西亚),http://31.43.191.125:8080/restream/restream/34674
 天映频道(马来西亚),http://tv.cloudcdn.me:80/live.ts?channelId=93754&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
