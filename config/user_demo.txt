@@ -294,6 +294,7 @@ CHC影迷电影,http://107.150.60.122/live/chchd.m3u8
 🌊港·澳·台·新,#genre#
 Animax Asia Taiwan,http://125.227.210.55:3056/VideoInput/play.ts
 Aniplus Asia,https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-amg18481c1-amgplt0352/playlist.m3u8
+Crunchyroll,https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
 Arirang,http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 Arirang,http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
 Arirang,http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
@@ -698,7 +699,6 @@ WildEarth,https://wildearth-plex.amagi.tv/masterR1080p.m3u8
 CBC Kids Channel,https://amagi-streams.akamaized.net/hls/live/2120483/cbckids/master.m3u8
 Cartoon Network Asia,https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
 Cartoonito Asia,http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
-Crunchyroll,https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
 Disney Channel East,http://4.30.180.36:8420/disneychannel/index.m3u8?token=test
 Dora TV,https://jmp2.uk/plu-62e951258a26d40007b3034c.m3u8
 EBS kids,https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
@@ -767,7 +767,7 @@ FIFA+,https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b
 FIFA+,https://jmp2.uk/plu-660c29b5aec9680008f5b4a4.m3u8
 FIFA+ Women,https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8
 FITE 24/7,https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
-Fox Sports 1,http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+FS1,http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 FS1,http://tv.cloudcdn.me:80/live.ts?channelId=102480&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 FS2,http://tv.cloudcdn.me:80/live.ts?channelId=132180&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 Game Show Network East,https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8
