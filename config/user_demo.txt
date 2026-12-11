@@ -357,6 +357,7 @@ JOJG-DTV,https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761
 KBS Joy,https://xykt-fix.github.io/flv/KJ_W.m3u8
 KBS World,https://stream8.cinerama.uz/1448/playlist.m3u8
 KIX,https://freem3u.xyz/api/live/play.m3u8?vid=9901
+美亚电影,http://caonima.898757.xyz/l/T0c460B_fZZ49pZyLh5CAv79tpsnSMXZ-_jpXWatZxuCG8yoIr7HMnJbym1XMox9/index.m3u8
 Mei Ah Movie Channel,http://103.172.187.30:12000/stream/mytv/null-10/master.m3u8
 Mei Ah Movie Channel,http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
 Mei Ah Movie Channel,http://103.172.187.30:12000/stream/mytv/null-9/master.m3u8
@@ -447,6 +448,7 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 民視新聞,http://38.64.72.148/hls/modn/list/4012/chunklist0.m3u8
 民視新聞,http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
 民視新聞,http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
+年代新闻,http://caonima.898757.xyz/l/9M_qf9dW8jR0Vqz8eGW1H0lqCuHjI-Xi1jKNyBK1Mi5nVAgQJf1vm4-QTH96ugHn/index.m3u8
 凤凰中文,http://101.35.240.114:88/phenix.php?id=fhzw
 凤凰中文,http://127.0.0.1:34567/fh/f7f48462-9b13-485b-8101-7b54716411ec.flv
 凤凰中文,http://221.7.175.154:85/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -543,21 +545,21 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 翡翠台,https://cdn.qd.je/163189/jade2
 翡翠台4K,https://cdn.qd.je/163189/fct4k
 香港卫视,http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
-龍祥時代電影台,http://31.43.191.125:8080/vip6821768502490/6c17bae55394/34825
-龍華偶像台,https://cc.123.rr.kg/163189/lhox
-龍華偶像台,https://cdn.qd.je/163189/lhox
-龍華卡通台,https://cc.123.rr.kg/163189/lhkt
-龍華卡通台,https://cdn.qd.je/163189/lhkt
-龍華戲劇台,https://cc.123.rr.kg/163189/lhxj
-龍華戲劇台,https://cdn.qd.je/163189/lhxj
-龍華日韓台,https://cc.123.rr.kg/163189/lhrh
-龍華日韓台,https://cdn.qd.je/163189/lhrh
-龍華洋片台,https://cc.123.rr.kg/163189/lhyp
-龍華洋片台,https://cdn.qd.je/163189/lhyp
-龍華經典台,https://cc.123.rr.kg/163189/lhjd
-龍華經典台,https://cdn.qd.je/163189/lhjd
-龍華電影台,https://cc.123.rr.kg/163189/lhdy
-龍華電影台,https://cdn.qd.je/163189/lhdy
+龍祥時代電影台,http://caonima.898757.xyz/l/CNUK4ieBxl9Ikgu-D853Y1Zt9BWFHgsj35H8cgMwChTUMS9lSYmzxm6zXQA8ONsT/index.m3u8
+龍華偶像台,http://caonima.898757.xyz/l/PhHehHOoZ5nLoGvPpjgfgP0SCGFs6lMfVaCx95q6QB0yYxqsV_DDQpMNyc1auG_e/index.m3u8
+龍華卡通台,http://caonima.898757.xyz/l/X41tjrFW_lBXOOy32bjhznPjN3J5_lLHJYnt9lIU8lD-sssz-cRTK6PqPQxctHZa/index.m3u8
+龍華戲劇台,http://caonima.898757.xyz/l/tCvEwRjosNFOUEKf4pM6333gZJYkwdfZNl3sUxyDUeggddAYO9-1Kft0EY9rDsMT/index.m3u8
+龍華日韓台,http://caonima.898757.xyz/l/ryBumeCfryajM9A1eTTDDRpp2aYsw3YmbEo_xrhfPrFc0OEgB6g2d6LsETV7_Vtc/index.m3u8
+龍華洋片台,http://caonima.898757.xyz/l/lYBYt3p2l7YqVibI-kJDR031NRRS1hmZ6VrVqyYdPcGF-dTA6P2iqoVZ65F6uAvu/index.m3u8
+龍華經典台,http://caonima.898757.xyz/l/BFYfnFi36zShb93WV6GX_1n1zGNwMVVTDv1tg3YDCFWKflUxfeDz1lU-eFaYajBP/index.m3u8
+龍華電影台,http://caonima.898757.xyz/l/x5QTTWvrKJ0stc1hSjfBOAq2yJgiB-yw8CNeh_JvhLrw_Yv2Ey8LKSk7n9MUHuIq/index.m3u8
+纬来体育台,http://caonima.898757.xyz/l/dvsmZxb7Qvl2AAOodpL0KiN4QNv5_liiwfz69CXe4t_6Q1O2ipZnidBUGy5f8yZ4/index.m3u8
+纬来体育台,http://caonima.898757.xyz/l/AVo_Zc7jI56CuGuwDg_PA_mIUbc3EgumKts86Zz8b1_YRCPPxqCqvvGJ4f444Hq1/index.m3u8
+纬来日本台,http://caonima.898757.xyz/l/W8S1dsuy9vceBPXWzhzC-1ertJPoTps3-j2-uDJ_YSO0xP1q83A4k7AlnkLdQUfc/index.m3u8
+纬来电影台,http://caonima.898757.xyz/l/SAob9mcN4ItGseKmCb5qbteKhJ7S2BmmUxX4fM97FKhbrQE9S1mH5Gg8vllCSRnI/index.m3u8
+纬来综合台,http://caonima.898757.xyz/l/_uy8ohRJOnvcNMk-VlBVtTo-SSLamGyWk2jdrD_bOS3kvkMoO3ZQqZy9kZ0vP8WR/index.m3u8
+纬来育乐,http://caonima.898757.xyz/l/DA7ilxTcB0IEaTvZi3t9u8z0rj3DPOniTUTWp0d55YJGRfROSXp2049V8l2hSwlH/index.m3u8
+纬来精彩,http://caonima.898757.xyz/l/M_zKsSo25BcPgEi1GNTQH5WXuvnnttaJ96qk5rqvOGnurLPZAA5zLuzmWtOBuIOJ/index.m3u8
 
 🇨🇦Canada,#genre#
 CBC News,https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8
@@ -741,6 +743,7 @@ TVOKids,https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/e
 Tiny Pop,https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
 Toonami Aftermath East,http://api.toonamiaftermath.com:3000/est/playlist.m3u8
 Yoyo TV,http://mtayeh.ottb.xyz/live/774710333494/659822672281/59169.ts
+Yoyo TV,http://caonima.898757.xyz/l/EvcLPaa76TLtTmjQFSro5KOXhn3oGZBvPZmYUbWdt4X8wHgUf3q5s3xVmv2imPen/index.m3u8
 浙江少儿频道,rtmp://splay-qukan.cztv.com/live/1792055184232041?auth_key=1886663369-8067bfcb3c684fe98dc7e8ab4b018582-0-3adb461e15e39f56e7a75b9b7f80377d
 卡酷少儿,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btvkk
 卡酷少儿,http://198.204.228.26/live/btvkk.m3u8
