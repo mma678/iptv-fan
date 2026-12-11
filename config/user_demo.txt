@@ -329,6 +329,7 @@ Astro FAM Times,http://31.43.191.125:8080/restream/restream/34572
 ASTRO QJ,http://tv.cloudcdn.me:80/live.ts?channelId=133055&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 Astro QJ,https://cdn3.indevs.in/stream/live/qj/
 AXN Asia Taiwan,http://125.227.210.55:4050/VideoInput/play.ts
+CATCHPLAY电影台,http://167.88.62.43:64003/0.ts
 Channel-5,https://cdn.qd.je/163189/ch5
 Channel-5,https://cc.123.rr.kg/163189/ch5
 Channel-8,https://cdn.qd.je/163189/ch8
@@ -381,6 +382,7 @@ TVB Plus,http://r.jdshipin.com/ndGgS
 TVB Plus,http://r.jdshipin.com/Nr5jq
 TVB Plus,https://cdn.qd.je/163189/tvbp
 TVB Plus,https://cdn.qd.je/163189/tvbpvtt
+TVB Plus,http://167.88.62.43:64012/0.ts
 TVB Vietnam,https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8
 TVB1,https://cdn.qd.je/163189/tvb1
 TVB1,https://cc.123.rr.kg/163189//tvb1
@@ -403,10 +405,12 @@ TVB亚洲武侠,http://cdn5.163189.xyz/163189/yzwx
 TVB娱乐新闻台,http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
 TVB娱乐新闻台,https://cdn.qd.je/163189/ylxw
 TVB娱乐新闻台,https://cc.123.rr.kg/163189/ylxw
+TVB少儿,https://hrtv.118138.xyz/hr/VFZC5bCR5YS_.m3u8
 TVB星河-1,https://cdn.qd.je/163189/tvbxh
 TVB星河-1,https://cc.123.rr.kg/163189/tvbxh
 TVB星河-1,https://cdn6.cc.cd/163189/tvbxh
 TVB星河-2,https://cdn.qd.je/163189/tvbxh2
+TVB星河-2,https://cdn3.indevs.in/stream/live/tvbxh/
 TVB星河-2,http://r.jdshipin.com/Voac4
 TVB星河-3,http://php.jdshipin.com/smt.php?id=Xinhe
 TVB星河-3,http://php.jdshipin.com/TVOD/iptv.php?id=xinghe
@@ -453,6 +457,7 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 凤凰中文,https://7612-5516-affc-d88b.kylintv.tv/live/pxinhd_iphone.m3u8
 凤凰中文,https://cdn.qd.je/163189/fhzw
 凤凰中文,https://cc.123.rr.kg/163189/fhzw
+凤凰电影,http://fn.122020.xyz:4000/rtp/239.253.93.81:6247
 凤凰电影,http://221.7.175.154:85/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
 凤凰资讯,http://101.35.240.114:88/phenix.php?id=fhzx
 凤凰资讯,http://127.0.0.1:34567/fh/7c96b084-60e1-40a9-89c5-682b994fb680.flv
@@ -477,7 +482,8 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 华丽翡翠台,https://cdn.qd.je/163189/hlfct
 华丽翡翠台,https://cc.123.rr.kg/163189/hlfct
 华丽翡翠台,https://cdn.qd.je/163189/hlt
-黄金华剧,http://cdn5.163189.xyz/163189/hjhjt
+黃金華劇台,http://cdn5.163189.xyz/163189/hjhjt
+黃金華劇台,http://caonima.898757.xyz/l/jt5DuQTh8S9RZKg_plSwY9qfyo7oXcoeJnjGvfGgQfpv9pUbIl-Hog_-J9Dg3SuD/index.m3u8
 天映经典-2,https://cdn3.indevs.in/stream/live/ccm/
 天映经典-2,https://cdn.qd.je/163189/ccm2
 天映经典-2,http://cdn5.163189.xyz/163189/ccm2
