@@ -406,6 +406,7 @@ TVB娱乐新闻台,http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
 TVB娱乐新闻台,https://cdn.qd.je/163189/ylxw
 TVB娱乐新闻台,https://cc.123.rr.kg/163189/ylxw
 TVB少儿,https://hrtv.118138.xyz/hr/VFZC5bCR5YS_.m3u8
+TVB少儿,http://caonima.898757.xyz/l/1DeVJAxnaI1CBRzCB9wqa0Uz-6k0wnSdnMQJILmXTPw-8wc5gQGMXlAC5wUQf_R6/index.m3u8
 TVB星河-1,https://cdn.qd.je/163189/tvbxh
 TVB星河-1,https://cc.123.rr.kg/163189/tvbxh
 TVB星河-1,https://cdn6.cc.cd/163189/tvbxh
@@ -476,12 +477,16 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 凤凰香港,http://r.jdshipin.com/yDoTN
 凤凰香港,https://cdn.qd.je/163189/fhhk
 凤凰卫视,http://221.7.175.154:8445/tsfile/live/1020_1.m3u8
+凤凰美洲,http://mtayeh.ottb.xyz/live/774710333494/659822672281/58610.ts
 千禧经典台,https://cdn.qd.je/163189/tvbc
 千禧经典台,http://php.jdshipin.com/smt.php?id=Tvbclassic
 华丽翡翠台,http://php.jdshipin.com/TVOD/iptv.php?id=huali2
 华丽翡翠台,https://cdn.qd.je/163189/hlfct
 华丽翡翠台,https://cc.123.rr.kg/163189/hlfct
 华丽翡翠台,https://cdn.qd.je/163189/hlt
+華語劇台,http://caonima.898757.xyz/l/OQ8mVYAFzQgfNyRQXgw6J8kPuN4qeihm2xN3j2qn0UD30Pov4G1ufDXmRLiqFFNh/index.m3u8
+粵語片台,http://caonima.898757.xyz/l/oDu-Q8DHMECq5DQIuIcXX6cQNCa1hhIg-tB1ZwSLTuAgLUFk0Vy1HlukdSMzGHs7/index.m3u8
+亞洲劇台,http://caonima.898757.xyz/l/xd49k00Ef-RW6i1EmTLH9nzlYL9xv3_hc1hO2b2svg95M9RtrETDrl1yKAgJ5mkn/index.m3u8
 黃金華劇台,http://cdn5.163189.xyz/163189/hjhjt
 黃金華劇台,http://caonima.898757.xyz/l/jt5DuQTh8S9RZKg_plSwY9qfyo7oXcoeJnjGvfGgQfpv9pUbIl-Hog_-J9Dg3SuD/index.m3u8
 天映经典-2,https://cdn3.indevs.in/stream/live/ccm/
