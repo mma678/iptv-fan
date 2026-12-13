@@ -472,6 +472,7 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 凤凰资讯,https://cdn.qd.je/163189/fhzx
 凤凰资讯,https://cc.123.rr.kg/163189/fhzx
 凤凰资讯,https://cdn.qd.je/163189.php?id=fhzx
+凤凰香港,https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
 凤凰香港,http://101.35.240.114:88/phenix.php?id=fhhk
 凤凰香港,http://127.0.0.1:34567/fh/15e02d92-1698-416c-af2f-3e9a872b4d78.flv
 凤凰香港,http://php.jdshipin.com/TVOD/iptv.php?id=fhhk
