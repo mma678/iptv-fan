@@ -352,7 +352,8 @@ HOY77 TV,https://cdn.qd.je/163189/hoy
 HOY77 TV,https://cc.123.rr.kg/163189/hoy
 HOY77 TV,https://cdn.qd.je/163189/hoy2
 HOY76 Live,https://cdn.qd.je/163189/hoy76
-HOY78 資訊台,https://cdn.qd.je/163189/hoy78
+HOY78,https://cdn.qd.je/163189/hoy78
+HOY78,https://fast.hidns.vip/163189/hoy78
 JOJG-DTV,https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8
 KBS Joy,https://xykt-fix.github.io/flv/KJ_W.m3u8
 KBS World,https://stream8.cinerama.uz/1448/playlist.m3u8
