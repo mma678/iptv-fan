@@ -351,7 +351,7 @@ HOY77 TV,http://r.jdshipin.com/sFw4S
 HOY77 TV,https://cdn.qd.je/163189/hoy
 HOY77 TV,https://cc.123.rr.kg/163189/hoy
 HOY77 TV,https://cdn.qd.je/163189/hoy2
-HOY76,https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
+HOY76 Live,https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
 HOY76 Live,https://cdn.qd.je/163189/hoy76
 HOY78,https://cdn.qd.je/163189/hoy78
 HOY78,https://fast.hidns.vip/163189/hoy78
