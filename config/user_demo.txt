@@ -547,6 +547,7 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 翡翠台,https://cdn.qd.je/163189/fctvtt
 翡翠台,https://cdn.qd.je/163189/jade
 翡翠台,https://cdn.qd.je/163189/jade2
+翡翠台4K,http://caonima.898757.xyz/l/dQK86V9hf9FuDPMpsmBj70RiEYVM-plaA98RKYppJMNKzlHpA0Tua0RoFzBd11EG/index.m3u8
 翡翠台4K,https://cdn.qd.je/163189/fct4k
 香港卫视,http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
 龍祥時代電影台,http://caonima.898757.xyz/l/CNUK4ieBxl9Ikgu-D853Y1Zt9BWFHgsj35H8cgMwChTUMS9lSYmzxm6zXQA8ONsT/index.m3u8
