@@ -281,8 +281,10 @@ CHC影迷电影,http://107.150.60.122/live/chchd.m3u8
 新闻综合,http://116.236.204.18:1234/651632657
 新闻综合,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=shxwhd
 新闻综合,https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8
+新闻综合,http://8.137.121.66:20241/651632657
 东方影视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=shdsjhd
 东方影视,http://38.75.136.137:98/gslb/dsdqpub/shdsjhd.m3u8?auth=testpub
+东方影视,http://8.137.121.66:20241/617290047
 上海都市,http://38.75.136.137:98/gslb/dsdqpub/shylhd.m3u8?auth=testpub
 上海都市,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=shylhd
 五星体育,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=wxtyhd
@@ -292,10 +294,14 @@ CHC影迷电影,http://107.150.60.122/live/chchd.m3u8
 第一财经,http://38.75.136.137:98/gslb/dsdqpub/dycjhd.m3u8?auth=testpub
 第一财经,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dycjhd
 第一财经,http://116.236.204.18:1234/608780988
+第一财经,http://8.137.121.66:20241/608780988
 生活时尚,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=shsshd
 生活时尚,http://171.8.138.124:8800/rtp/239.16.20.114:11140
 都市剧场,http://38.75.136.137:98/gslb/dsdqpub/dsjchd.m3u8?auth=testpub
 都市剧场,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dsjchd
+上海新纪实,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
+看东方4K,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+劲爆体育,http://120.238.94.82:9901/tsfile/live/1086_1.m3u8#http://183.237.95.108:9901/tsfile/live/1074_1.m3u8?key=txiptv&amp;playlive=0&amp;authid=0
 
 🌊港·澳·台·新,#genre#
 Animax Asia Taiwan,http://125.227.210.55:3056/VideoInput/play.ts
