@@ -767,9 +767,11 @@ PBS Kids East,https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53
 PBS Kids Mountain,https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8
 PBS Kids West,https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8
 Nick Jr.,https://jmp2.uk/plu-62bdb75c3afd1200079146a6.m3u8
+Nick Jr.,http://caonima.898757.xyz/l/sKWDj6vjT53rpIF0UBuiX48xS_GEbGVporYZEXFCZXfdBLMg9QDCktFbt3rER9n6/index.m3u8
 Nick Jr. Club,https://jmp2.uk/plu-5ddd7cb2cbb9010009b4fe32.m3u8
 Nick Jr. Club,https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8
-Nickelodeon (US),http://198.58.104.90:8989/nickelodeon/index.m3u8
+Nickelodeon,http://198.58.104.90:8989/nickelodeon/index.m3u8
+Nickelodeon,http://caonima.898757.xyz/l/Rl-yXsWbnreoxA03oYFGFwIkksx_McqYvw92DtSvnhPymQzczBA0SILQaPcDWjif/index.m3u8
 Nicktoons (US),http://41.205.93.154/NICKTOONS/index.m3u8
 Nicktoons Asia,https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8
 Pokémon,https://jmp2.uk/plu-66ebf4a88131f10008b74739.m3u8
@@ -792,6 +794,9 @@ Zoo Moo,https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 优漫卡通,http://107.150.60.122/live/ymkt.m3u8
 嘉佳卡通,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdjjkt
 嘉佳卡通,http://192.151.150.154/live/gdjjkt.m3u8
+精選動漫台,http://caonima.898757.xyz/l/2KhM8v5NRCbLKaym8bFPdskmKLZXPwW1zGIKpntGS1Vo-I1HOQPneOavXkgD0x8Y/index.m3u8
+經典卡通台,http://caonima.898757.xyz/l/6ciosIMG1GWI1h66qyR8oZ28WunIuDnKUjUh5jGlRaW3hum90FZfFROfdWbxZ83y/index.m3u8
+靖天卡通台,http://caonima.898757.xyz/l/sO8E8Szn8z1gkJf27FkBCTyEgCIQ55ERC1JiE1CjEHB34rdnKI6-5EYm02rmWxd6/index.m3u8
 
 ⚽Sports Channels,#genre#
 ASTRO SPORTS PLUS,http://tv.cloudcdn.me:80/live.ts?channelId=133122&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
