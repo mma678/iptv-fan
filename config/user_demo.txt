@@ -136,8 +136,6 @@ CCTV-17,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd
 CCTV-17,http://74.91.26.218:82/live/cctv17hd.m3u8
 CCTV-17,https://php.jdshipin.com/TVOD/iptv.php?id=cctv17
 CCTV-17,https://cdn.qd.je/163189/cctv17
-CCTV 娱乐,http://mtayeh.ottb.xyz/live/774710333494/659822672281/58618.ts
-CCTV 戏曲,http://mtayeh.ottb.xyz/live/774710333494/659822672281/58619.ts
 CCTV+1,https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 CCTV+2,https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 CETV-1,http://198.204.228.26/live/cetv1hd.m3u8
@@ -332,8 +330,7 @@ Astro 爱奇艺,https://cdn.qd.je/163189/iqiyi
 Astro 爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
 Astro 爱奇艺,http://cdn5.163189.xyz/163189/iqiyi
 Astro FAM Times,http://31.43.191.125:8080/restream/restream/34572
-ASTRO QJ,http://tv.cloudcdn.me:80/live.ts?channelId=133055&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
-Astro QJ,https://cdn3.indevs.in/stream/live/qj/
+Astro QJ,http://tv.cloudcdn.me:80/live.ts?channelId=133055&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 AXN Asia Taiwan,http://125.227.210.55:4050/VideoInput/play.ts
 CATCHPLAY电影台,http://167.88.62.43:64003/0.ts
 Channel-5,https://cdn.qd.je/163189/ch5
