@@ -302,7 +302,6 @@ CHC影迷电影,http://107.150.60.122/live/chchd.m3u8
 劲爆体育,http://120.238.94.82:9901/tsfile/live/1086_1.m3u8#http://183.237.95.108:9901/tsfile/live/1074_1.m3u8?key=txiptv&amp;playlive=0&amp;authid=0
 
 🌊港·澳·台·新,#genre#
-Animax Asia Taiwan,http://125.227.210.55:3056/VideoInput/play.ts
 Aniplus Asia,https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-amg18481c1-amgplt0352/playlist.m3u8
 Crunchyroll,https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
 Arirang,http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
@@ -312,7 +311,6 @@ Arirang,http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/
 Arirang,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
 Arirang,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
 Arirang,https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
-Asian Drama,http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
 Astro AEC,https://cdn.qd.je/163189/aec
 Astro AEC,https://cdn3.indevs.in/stream/live/aec/
 Astro AEC,http://cdn5.163189.xyz/163189/aec
@@ -331,7 +329,6 @@ Astro 爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
 Astro 爱奇艺,http://cdn5.163189.xyz/163189/iqiyi
 Astro FAM Times,http://31.43.191.125:8080/restream/restream/34572
 Astro QJ,http://tv.cloudcdn.me:80/live.ts?channelId=133055&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
-AXN Asia Taiwan,http://125.227.210.55:4050/VideoInput/play.ts
 CATCHPLAY电影台,http://167.88.62.43:64003/0.ts
 Channel-5,https://cdn.qd.je/163189/ch5
 Channel-5,https://cc.123.rr.kg/163189/ch5
@@ -346,8 +343,6 @@ Discovering China,https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f
 EBS 1,http://ebsonairios.ebs.co.kr/groundwavetablet500k/tablet500k/playlist.m3u8?zshijd
 EBS 1,https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
 SBS,http://1.222.207.80:1935/live/cjbtv/chunklist_w1357270949.m3u8
-Golden Chinese Drama,http://103.172.187.30:12000/stream/mytv/null-8/master.m3u8
-Golden Jade,http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
 HBO Asia Taiwan,http://125.227.210.55:1003/VideoInput/play.ts
 HOY77 TV,http://php.jdshipin.com/TVOD/iptv.php?id=hoytv
 HOY77 TV,http://r.jdshipin.com/sFw4S
@@ -364,9 +359,6 @@ KBS World,https://stream8.cinerama.uz/1448/playlist.m3u8
 KIX,http://caonima.898757.xyz/l/GEmG3wAGpgcDvi40I7DMpCbnuYrQlRDQXWBTwUvgRuc0OM02FBrC952M3tPAOtYa/index.m3u8
 KIX,https://freem3u.xyz/api/live/play.m3u8?vid=9901
 美亚电影,http://caonima.898757.xyz/l/T0c460B_fZZ49pZyLh5CAv79tpsnSMXZ-_jpXWatZxuCG8yoIr7HMnJbym1XMox9/index.m3u8
-美亚电影,http://103.172.187.30:12000/stream/mytv/null-10/master.m3u8
-美亚电影,http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
-美亚电影,http://103.172.187.30:12000/stream/mytv/null-9/master.m3u8
 MBSニュース,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
 NHK General TV,https://nhk4.mov3.co/hls/nhk.m3u8
 NHK World Premium,https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
