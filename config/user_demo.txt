@@ -330,7 +330,6 @@ Discovering China,https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f
 EBS 1,http://ebsonairios.ebs.co.kr/groundwavetablet500k/tablet500k/playlist.m3u8?zshijd
 EBS 1,https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
 SBS,http://1.222.207.80:1935/live/cjbtv/chunklist_w1357270949.m3u8
-HBO Asia Taiwan,http://125.227.210.55:1003/VideoInput/play.ts
 HOY77 TV,http://php.jdshipin.com/TVOD/iptv.php?id=hoytv
 HOY77 TV,http://r.jdshipin.com/sFw4S
 HOY77 TV,https://cdn.qd.je/163189/hoy
@@ -343,7 +342,6 @@ JOJG-DTV,https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761
 KBS World,https://stream8.cinerama.uz/1448/playlist.m3u8
 KIX,http://caonima.898757.xyz/l/GEmG3wAGpgcDvi40I7DMpCbnuYrQlRDQXWBTwUvgRuc0OM02FBrC952M3tPAOtYa/index.m3u8
 KIX,https://freem3u.xyz/api/live/play.m3u8?vid=9901
-美亚电影台,http://caonima.898757.xyz/l/T0c460B_fZZ49pZyLh5CAv79tpsnSMXZ-_jpXWatZxuCG8yoIr7HMnJbym1XMox9/index.m3u8
 MBSニュース,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
 NHK General TV,https://nhk4.mov3.co/hls/nhk.m3u8
 NHK World Premium,https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
@@ -407,6 +405,7 @@ ViuTV,http://r.jdshipin.com/vSJvl
 ViuTV,https://10.fast.hidns.vip/163189/viu/
 ViuTV,https://cdn.qd.je/163189/viu
 ViuTV6,https://cdn.qd.je/163189/viu6
+美亚电影台,http://caonima.898757.xyz/l/T0c460B_fZZ49pZyLh5CAv79tpsnSMXZ-_jpXWatZxuCG8yoIr7HMnJbym1XMox9/index.m3u8
 三立台湾,https://hrtv.118138.xyz/hr/5LiJ56uL5Y-w5rm-.m3u8
 三立戲劇,http://61.221.215.25:8800/hls/41/index.m3u8
 三立新闻,http://caonima.898757.xyz/l/AywmrsrtoWTYK9xaKB44_-u18jE9HrFmo_o5tX4XjUEBKeU6Qb0Q9PZI9Glm9_v6/index.m3u8
