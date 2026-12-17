@@ -358,6 +358,7 @@ NOW 新闻,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
 NOW 星影粤,https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
 NOW 财经,https://hrtv.118138.xyz/hr/Tk9X6LSi57uP.m3u8
 Thai PBS,https://live-us1.thaimomo.com/live-as/chThaipbshd-2/playlist.m3u8
+PopC,http://caonima.898757.xyz/l/6A8hhtdS8OdEvUUu7N6ZTFfX44OULwLRA8TH5rwXvG-yOk0AbihBsqRnIYX11DRW/index.m3u8
 RTHK 31,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk31
 RTHK 31,https://cdn.qd.je/163189/rthk31
 RTHK 31,https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
@@ -366,6 +367,7 @@ RTHK 33,https://cdn.qd.je/163189/rthk33
 TVB Drama,https://cdn.qd.je/163189/tvbd
 TVB Drama,http://cdn5.163189.xyz/163189/tvbd
 TVB Drama,https://amg01868-amg01868c5-tvbanywhere-us-4493.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbdrama-tvbanywhereus/playlist.m3u8
+TVB Drama,https://hrtv.118138.xyz/hr/VFZC5Ymn6ZuG5Y-w.m3u8
 TVB Plus,http://r.jdshipin.com/ndGgS
 TVB Plus,http://r.jdshipin.com/Nr5jq
 TVB Plus,https://cdn.qd.je/163189/tvbp
@@ -379,6 +381,8 @@ TVBJ1,https://cdn.qd.je/163189/j1
 TVBJ1,http://line.tivi-one.net:80/play/live.php?extension=ts&mac=00:1A:79:C6:EE:76&stream=1495598
 TVBJ1,https://amg01868-amg01868c6-tvbanywhere-us-4494.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01868-tvbusa-tvbj1-tvbanywhereus/cb563d1d7e6c648d9cd43a78d4f562c0a65928d80b6c852a6ab454876da64607d1e3b680fd358b785d9f01de6a1a0a080361cf12ce3407c3d56aea173e7d11748498ab6baecc4152edc70d2a2bb37a1f51ff1e6389670674d6f15559d36dfb294757bb5d3f5233dfb95db02300ccd2178a7e7f8ab08c633d2f4756ca0909b7a35da0ffe15511d24e9b874d1cd6311cb4a07af3e265caf2d5469949b94cc945c9d1eedc8750c0a4a2599857b872633f23798ace6c81c52fcdb0e3612d88613b1c511af2b591ff4025914f464efdf1caf166f01e94e64fe46133a84e903de25aee3afa51f7bb0ccac2badb510f3da1d25262229fe8a181fe475cd70bc086cceb5a5fbcc939596cec50824c415f91f9d85a88ce01e4d549e4e4336552aa904188d3a180e7b18444ee4fa0afcfab1e6a6f4a2a3fdc20c8f66cdf3a9379b8de2c2f5d4041dff73faf92cf5c316c5691885bc61641ceb1fb82db1d75cd640b48d763d6551669c2201e1f8f4ca9c04906e7270e967b28e86725924beab92fecd5b88f676befaaad28fe6bfcfb18d3e20ba76a4e3f68d7e63a1242160dba8767092337c04af4c3cb93146361bcada294a5523c147700206ae186b629c9de9a477771c057352e701e03e467bc088f5a0f6a5fc81ac0e2086495393239e9b53a624f7e9abac0ebe8edeb748540e0fbd20b0a046c51910e5f6204a3b7894ab33c4e68735e8530694cb90256309affa7debda558e7bf4195154d3046e9cd4d36633f726719d5857bd24cdd8704a99eb83aa68b8b00408066e36b609fd4cf22fbe580c9410a9c9559186a92a14baf1939d115de7ab7d462ddb50f7a764d414cd1c057f051adda94d3149d29a35d060c8d12de98f1b2db670c99fb2432371a1b166f42492e19b6ded961721786d605b60adfda79ff136561650db4f8015a95a6741392217b6eb19fc89ebede0c1df53fcb65c87202ab2561448bd82ee889e3ccfc956a515aaddcc14dbfb2c688c8c2d3367b790a5affc059547e825a9aeb06e5be5378e68df994b0018c6ef034b580b923aa29b5c2b813b3a29d94831f96f5c73586a3c2c956b689044caf7edf0d1e0c9d9ee1e71783b0de29599a9064186514c310714fdda3bb25c52eaaef3a2b9de7233987325a49878ea5d93380e7a0105d8855b2edfe34d7373307f4b4fa0a5e850b1fab645668af7dfd8885990e8b8c3e0f4be4070b8d38d186891c1145a79c622a3d1e4c3b3d91110c62b4652a9213bcb2b6ea2838d855d14f2da923fe9407e9f245aed4c1f0a5ea7737f7a65c46a35fb64b9f2adcdc89f720eb0237fa26c16817ccb5ebf7c6e8c8a0dc9f4f0a6af16aaf499926d496d3d41f612775c406374629866ce5021b5692cb4d8aea0d5b8fd0f90cd4151622261123c40db18c1f2b147ade061c782aa4da0faf5e78e6d6b69ad1f01273bffd1a7489/197/1280x720_2657019/index.m3u8
 TVBe,http://line.tivi-one.net:80/play/live.php?extension=ts&mac=00:1A:79:C6:EE:76&stream=1495602
+TVBS,http://caonima.898757.xyz/l/KnRbwpl_n_I87AvbIYHliS6lrQA2HbIb3P3M6yViZdrk27keXhrzR8RrYqECSAQc/index.m3u8
+TVBS,http://caonima.898757.xyz/l/e8IR5_nJUSwVznz989G8M0zrXiWzSkDgDi1WvzHBGi_7wNRbu_rFKTUJVYefqa8o/index.m3u8
 TVBS,https://hrtv.118138.xyz/hr/VFZCUw.m3u8
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8
@@ -426,6 +430,8 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 八大娱乐,https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8
 八大精彩,https://hrtv.118138.xyz/hr/5YWr5aSn57K-5b2p.m3u8
 八大综合,https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8
+民视影剧,https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
+爱尔达影剧,https://hrtv.118138.xyz/hr/54ix5bCU6L6-5b2x5Ymn.m3u8
 靖天映画,https://hrtv.118138.xyz/hr/6Z2W5aSp5pig55S7.m3u8
 靖天电影,https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
 靖天日本,http://caonima.898757.xyz/l/fjGR2IjzQiovHSWMEDZsidv9QeEuBSrMIRcqeQzkEz5OWWVz78D7xtrIVkTV2lAN/index.m3u8
@@ -484,6 +490,8 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 華語劇台,http://caonima.898757.xyz/l/OQ8mVYAFzQgfNyRQXgw6J8kPuN4qeihm2xN3j2qn0UD30Pov4G1ufDXmRLiqFFNh/index.m3u8
 粵語片台,http://caonima.898757.xyz/l/oDu-Q8DHMECq5DQIuIcXX6cQNCa1hhIg-tB1ZwSLTuAgLUFk0Vy1HlukdSMzGHs7/index.m3u8
 亞洲劇台,http://caonima.898757.xyz/l/xd49k00Ef-RW6i1EmTLH9nzlYL9xv3_hc1hO2b2svg95M9RtrETDrl1yKAgJ5mkn/index.m3u8
+亞洲劇台,https://hrtv.118138.xyz/hr/VFZC5Lqa5rSy5Ymn6ZuG.m3u8
+TVB经典台,https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
 黃金華劇台,http://cdn5.163189.xyz/163189/hjhjt
 黃金華劇台,http://caonima.898757.xyz/l/jt5DuQTh8S9RZKg_plSwY9qfyo7oXcoeJnjGvfGgQfpv9pUbIl-Hog_-J9Dg3SuD/index.m3u8
 天映经典,https://cdn3.indevs.in/stream/live/ccm/
@@ -510,6 +518,7 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 无线新闻,https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
 无线新闻,https://php.946985.filegear-sg.me/tvbnews.php?id=c
 无线新闻,https://php.946985.filegear-sg.me/tvbnews.php?id=inews
+无线新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 明珠台,http://php.jdshipin.com/TVOD/iptv.php?id=mzt
 明珠台,http://php.jdshipin.com/TVOD/iptv.php?id=mzt2
 明珠台,http://r.jdshipin.com/GeWKr?id=mzt720
@@ -532,6 +541,7 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 翡翠台,https://cdn.qd.je/163189/fct
 翡翠台,https://cdn.qd.je/163189/fct2
 翡翠台,https://cdn.qd.je/163189/fctvtt
+翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
 翡翠台,https://cdn.qd.je/163189/jade
 翡翠台,https://cdn.qd.je/163189/jade2
 翡翠台4K,http://caonima.898757.xyz/l/dQK86V9hf9FuDPMpsmBj70RiEYVM-plaA98RKYppJMNKzlHpA0Tua0RoFzBd11EG/index.m3u8
