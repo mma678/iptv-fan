@@ -418,6 +418,8 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 靖天資訊,http://caonima.898757.xyz/l/ZqSmEeFd45q43HsTUinjOPf4UxEj49_9_LXPmyKfhBrUZfslvLYbHiMgqjlmbjHX/index.m3u8
 靖天國際,http://caonima.898757.xyz/l/t3pbRySu7l9UCrjBcZkB-t9fRbRpxuIuVYybmbZGYhaysmiCkTNZsHYt-hJuQ6uu/index.m3u8
 靖天國際,https://hrtv.118138.xyz/hr/6Z2W5aSp5Zu96ZmF.m3u8
+卫视动作,https://hrtv.118138.xyz/hr/5Y2r6KeG5Yqo5L2c.m3u8
+华视新闻,https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8
 中天新聞,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 中天新聞,http://222.128.55.152:9080/live/fc.m3u8
 中视新闻,https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8
@@ -425,12 +427,15 @@ ViuTV6,https://cdn.qd.je/163189/viu6
 中视精彩,http://167.88.62.43:64009/0.ts
 中视经典,http://167.88.62.43:64008/0.ts
 台視新聞,http://222.128.55.152:9080/live/ts.m3u8
+台视新闻,https://hrtv.118138.xyz/hr/5Y-w6KeG5paw6Ze7.m3u8
 台視新聞,http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8
 台視新聞,http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
 台視新聞,http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
+台视综合,https://hrtv.118138.xyz/hr/5Y-w6KeG57u85ZCI.m3u8
 民視新聞,http://38.64.72.148/hls/modn/list/4012/chunklist0.m3u8
 民視新聞,http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
 民視新聞,http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
+民视新闻,https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8
 凤凰中文,http://31.43.191.125:8080/restream/restream/34629
 凤凰中文,http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
 凤凰中文,http://r.jdshipin.com/cCCzW
@@ -473,6 +478,7 @@ TVB经典台,https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
 寰宇新闻台湾,https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze75Y-w5rm-.m3u8
 年代新闻,http://caonima.898757.xyz/l/9M_qf9dW8jR0Vqz8eGW1H0lqCuHjI-Xi1jKNyBK1Mi5nVAgQJf1vm4-QTH96ugHn/index.m3u8
 年代新闻,https://hrtv.118138.xyz/hr/5bm05Luj5paw6Ze7.m3u8
+年代MUCH,https://hrtv.118138.xyz/hr/5bm05LujTVVDSA.m3u8
 非凡新闻,https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8
 非凡新闻,http://167.88.62.43:64018/0.ts
 美食星球,http://167.88.62.43:64017/0.ts
