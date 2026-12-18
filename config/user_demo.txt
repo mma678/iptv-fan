@@ -230,6 +230,7 @@ CHC影迷电影,http://107.150.60.122/live/chchd.m3u8
 广东卫视,http://107.150.60.122/live/gdwshd.m3u8
 大湾区卫视,http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub
 大湾区卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nfws
+大湾区卫视,http://167.88.62.43:64011/0.ts
 深圳卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd
 深圳卫视,http://120.40.39.246:352/newlive/live/hls/28/live.m3u8
 
@@ -244,6 +245,7 @@ CHC影迷电影,http://107.150.60.122/live/chchd.m3u8
 广东体育,http://173.208.234.146/live/gdty.m3u8
 广东体育,http://r.jdshipin.com/LiYdg
 广东体育,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdty
+广东体育,http://167.88.62.43:64013/0.ts
 广东新闻,http://173.208.234.146/live/gdxw.m3u8
 广东新闻,http://74.91.26.218:82/live/gdxw.m3u8
 广东新闻,http://38.75.136.137:98/gslb/dsdqpub/gdxw.m3u8?auth=testpub
@@ -504,8 +506,11 @@ TVB经典台,https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
 翡翠台,https://cdn.qd.je/163189/jade
 翡翠台,https://cdn.qd.je/163189/jade2
+翡翠台,http://167.88.62.43:64022/0.ts
 翡翠台4K,http://caonima.898757.xyz/l/dQK86V9hf9FuDPMpsmBj70RiEYVM-plaA98RKYppJMNKzlHpA0Tua0RoFzBd11EG/index.m3u8
 翡翠台4K,https://cdn.qd.je/163189/fct4k
+新時代電視1台,http://167.88.62.43:64026/0.ts
+新時代電視2台,http://167.88.62.43:64022/0.ts
 龍祥時代電影台,http://caonima.898757.xyz/l/CNUK4ieBxl9Ikgu-D853Y1Zt9BWFHgsj35H8cgMwChTUMS9lSYmzxm6zXQA8ONsT/index.m3u8
 龍華偶像台,http://caonima.898757.xyz/l/PhHehHOoZ5nLoGvPpjgfgP0SCGFs6lMfVaCx95q6QB0yYxqsV_DDQpMNyc1auG_e/index.m3u8
 龍華卡通台,http://caonima.898757.xyz/l/X41tjrFW_lBXOOy32bjhznPjN3J5_lLHJYnt9lIU8lD-sssz-cRTK6PqPQxctHZa/index.m3u8
@@ -674,11 +679,15 @@ Arirang,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch
 Arirang,https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 EBS 1,http://ebsonairios.ebs.co.kr/groundwavetablet500k/tablet500k/playlist.m3u8?zshijd
 EBS 1,https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
-SBS,http://1.222.207.80:1935/live/cjbtv/chunklist_w1357270949.m3u8
 JOJG-DTV,https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8
+KBS Story,http://167.88.62.43:64005/0.ts
 KBS World,https://stream8.cinerama.uz/1448/playlist.m3u8
+Mnet,http://167.88.62.43:64015/0.ts
+SBS,http://1.222.207.80:1935/live/cjbtv/chunklist_w1357270949.m3u8
+SBS Plus,http://167.88.62.43:64006/0.ts
 TV Chosun,http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
-MBSニュース,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
+AT-X（アニメシアターX）,http://167.88.62.43:64001/0.tsMBSニュース,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
+MBSニュース,http://167.88.62.43:64002/0.ts
 NHK General TV,https://nhk4.mov3.co/hls/nhk.m3u8
 NHK World Premium,https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
 NHK World Japan,http://nmk.ioapk.com:5050/4gtv-live168/index.m3u8
