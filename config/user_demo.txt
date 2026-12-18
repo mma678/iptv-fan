@@ -233,6 +233,8 @@ CHC影迷电影,http://107.150.60.122/live/chchd.m3u8
 大湾区卫视,http://167.88.62.43:64011/0.ts
 深圳卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd
 深圳卫视,http://120.40.39.246:352/newlive/live/hls/28/live.m3u8
+黑龙江卫视,http://167.88.62.43:64014/0.ts
+四川卫视,http://167.88.62.43:64019/0.ts
 
 ☘️广东频道,#genre#
 广东珠江,http://173.208.234.146/live/gdzj.m3u8
@@ -312,6 +314,7 @@ Astro 爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
 Astro 爱奇艺,http://cdn5.163189.xyz/163189/iqiyi
 Astro FAM Times,http://31.43.191.125:8080/restream/restream/34572
 Astro QJ,http://tv.cloudcdn.me:80/live.ts?channelId=133055&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+Astro QJ,http://167.88.62.43:64004/0.ts
 CATCHPLAY电影台,http://167.88.62.43:64003/0.ts
 Channel-5,https://cdn.qd.je/163189/ch5
 Channel-8,https://cdn.qd.je/163189/ch8
@@ -824,6 +827,7 @@ NOW SPORTS LEAGUE,http://tv.cloudcdn.me:80/live.ts?channelId=129140&uid=10223&de
 NFL Channel,https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
 NHL Network,https://nhl-firetv.amagi.tv/playlist.m3u8
 PGA Tour,https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8
+SBS Sports,http://167.88.62.43:64029/0.ts
 SKY SPORTS FOOTBALL,http://tv.cloudcdn.me:80/live.ts?channelId=308&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 SKY SPORTS MAIN EVENT,http://tv.cloudcdn.me:80/live.ts?channelId=284&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 SKY SPORTS NEWS,http://tv.cloudcdn.me:80/live.ts?channelId=285&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
