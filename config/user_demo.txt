@@ -552,10 +552,7 @@ Teletubbies,https://dv8lsrd8fecw9.cloudfront.net/master.m3u8
 The LEGO Channel,https://dltiqboxjw21d.cloudfront.net/index.m3u8
 Tiny Pop,https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
 Toon Googles Junior,https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8
-TVB少儿,https://hrtv.118138.xyz/hr/VFZC5bCR5YS_.m3u8
-TVB少儿,http://caonima.898757.xyz/l/1DeVJAxnaI1CBRzCB9wqa0Uz-6k0wnSdnMQJILmXTPw-8wc5gQGMXlAC5wUQf_R6/index.m3u8
 Zoo Moo,https://zoomoo-samsungau.amagi.tv/playlist.m3u8
-东森幼幼,http://caonima.898757.xyz/l/EvcLPaa76TLtTmjQFSro5KOXhn3oGZBvPZmYUbWdt4X8wHgUf3q5s3xVmv2imPen/index.m3u8
 浙江少儿频道,rtmp://splay-qukan.cztv.com/live/1792055184232041?auth_key=1886663369-8067bfcb3c684fe98dc7e8ab4b018582-0-3adb461e15e39f56e7a75b9b7f80377d
 卡酷少儿,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btvkk
 卡酷少儿,http://198.204.228.26/live/btvkk.m3u8
@@ -575,6 +572,9 @@ Zoo Moo,https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 MOMO親子台,http://caonima.898757.xyz/l/npe4q7YFE_2oDf6OzzqkONLW2oyhqEMgJXNcIRsUEAaqpzt9oTZPquVKangkN8Kx/index.m3u8
 達文西頻道,http://caonima.898757.xyz/l/Fbrnirt7HtM16pICtsIrP2idrKDXCp2kSzv-ekrJqQ_wWdEdQrQ9RA6OSNhpCiVA/index.m3u8
 靖洋卡通 Nice Bingo,http://caonima.898757.xyz/l/fvVhLiR3WW-8es6nTskN-M41y5LBLgghH5cT0ITWS07t_aS88lCjHRcKtycEOqpE/index.m3u8
+TVB少儿,https://hrtv.118138.xyz/hr/VFZC5bCR5YS_.m3u8
+TVB少儿,http://caonima.898757.xyz/l/1DeVJAxnaI1CBRzCB9wqa0Uz-6k0wnSdnMQJILmXTPw-8wc5gQGMXlAC5wUQf_R6/index.m3u8
+东森幼幼,http://caonima.898757.xyz/l/EvcLPaa76TLtTmjQFSro5KOXhn3oGZBvPZmYUbWdt4X8wHgUf3q5s3xVmv2imPen/index.m3u8
 
 🇨🇦Canada,#genre#
 CBC News,https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8
