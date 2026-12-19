@@ -321,10 +321,10 @@ Astro 欢喜台,https://cdn.qd.je/163189/hxt
 Astro 欢喜台,https://cdn3.indevs.in/stream/live/hxt/
 Astro 欢喜台,http://cdn5.163189.xyz/163189/hxt
 Astro 欢喜台,http://ktpremium.world:2095/live/80996723/20332/25973.ts
-Astro 爱奇艺,https://cdn.qd.je/163189/iqiyi
-Astro 爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
-Astro 爱奇艺,http://cdn5.163189.xyz/163189/iqiyi
-Astro 爱奇艺,http://ktpremium.world:2095/live/80996723/20332/25961.ts
+爱奇艺iQIYI,https://cdn.qd.je/163189/iqiyi
+爱奇艺iQIYI,https://cdn3.indevs.in/stream/live/iqiyi/
+爱奇艺iQIYI,http://cdn5.163189.xyz/163189/iqiyi
+爱奇艺iQIYI,http://ktpremium.world:2095/live/80996723/20332/25961.ts
 Astro FAM Times,http://31.43.191.125:8080/restream/restream/34572
 Astro QJ,http://tv.cloudcdn.me:80/live.ts?channelId=133055&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 Astro QJ,http://167.88.62.43:64004/0.ts
@@ -353,14 +353,14 @@ HOY76,http://ktpremium.world:2095/live/80996723/20332/1029311.ts
 HOY78,https://cdn.qd.je/163189/hoy78
 HOY78,https://fast.hidns.vip/163189/hoy78
 HOY78,http://ktpremium.world:2095/live/80996723/20332/492403.ts
-KIX,http://ktpremium.world:2095/live/80996723/20332/1011417.ts
 KIX,https://freem3u.xyz/api/live/play.m3u8?vid=9901
-Now新闻台,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
-Now新闻台,http://ktpremium.world:2095/live/80996723/20332/1013765.ts
-Now财经台,https://hrtv.118138.xyz/hr/Tk9X6LSi57uP.m3u8
-Now财经台,http://ktpremium.world:2095/live/80996723/20332/1013766.ts
-Now直播台,http://ktpremium.world:2095/live/80996723/20332/1013763.ts
-Now紫金国际台,http://ktpremium.world:2095/live/80996723/20332/910952.ts
+KIX,http://ktpremium.world:2095/live/80996723/20332/910940.ts
+Now 新闻台,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
+Now 新闻台,http://ktpremium.world:2095/live/80996723/20332/1013765.ts
+Now 财经台,https://hrtv.118138.xyz/hr/Tk9X6LSi57uP.m3u8
+Now 财经台,http://ktpremium.world:2095/live/80996723/20332/1013766.ts
+Now 直播台,http://ktpremium.world:2095/live/80996723/20332/1013763.ts
+Now 紫金国际台,http://ktpremium.world:2095/live/80996723/20332/910952.ts
 PopC,http://ktpremium.world:2095/live/80996723/20332/1011417.ts
 RTHK 31,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk31
 RTHK 31,https://cdn.qd.je/163189/rthk31
