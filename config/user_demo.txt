@@ -436,7 +436,7 @@ ViuTV6,http://ktpremium.world:2095/live/80996723/20332/877042.ts
 三立综合台,http://ktpremium.world:2095/live/80996723/20332/877054.ts
 三立都会台,http://ktpremium.world:2095/live/80996723/20332/1003300.ts
 三立国际台,http://ktpremium.world:2095/live/80996723/20332/1113874.ts
-Hokka TV,http://ktpremium.world:2095/live/80996723/20332/995282.ts
+客家电视台,http://ktpremium.world:2095/live/80996723/20332/995282.ts
 东森新闻,https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8
 东森新闻,http://ktpremium.world:2095/live/80996723/20332/870544.ts
 东森财经新闻,http://ktpremium.world:2095/live/80996723/20332/515196.ts
@@ -591,30 +591,30 @@ TVB经典台,https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
 翡翠台4K,https://cdn.qd.je/163189/fct4k
 新時代電視1台,http://167.88.62.43:64026/0.ts
 新時代電視2台,http://167.88.62.43:64022/0.ts
-龍華偶像,http://ktpremium.world:2095/live/80996723/20332/1029149.ts
-龍華戲劇,http://ktpremium.world:2095/live/80996723/20332/515083.ts
-龍華電影,http://ktpremium.world:2095/live/80996723/20332/918602.ts
-龍華日韓,http://ktpremium.world:2095/live/80996723/20332/948087.ts
-龍華經典,http://ktpremium.world:2095/live/80996723/20332/1029148.ts
-Classica古典音乐台,http://ktpremium.world:2095/live/80996723/20332/995288.ts
 纬来体育,http://ktpremium.world:2095/live/80996723/20332/877044.ts
 纬来日本,http://ktpremium.world:2095/live/80996723/20332/870550.ts
 纬来精彩,http://ktpremium.world:2095/live/80996723/20332/900848.ts
 采昌影剧,http://ktpremium.world:2095/live/80996723/20332/870545.ts
 靖天國際台,http://ktpremium.world:2095/live/80996723/20332/515025.ts
 靖天國際台,https://hrtv.118138.xyz/hr/6Z2W5aSp5Zu96ZmF.m3u8
+靖天戏剧台,http://ktpremium.world:2095/live/80996723/20332/918585.ts
 靖天日本台,http://ktpremium.world:2095/live/80996723/20332/918597.ts
 靖天映画,http://ktpremium.world:2095/live/80996723/20332/900862.ts
+靖天映画,https://hrtv.118138.xyz/hr/6Z2W5aSp5pig55S7.m3u8
 靖天歡樂台,http://ktpremium.world:2095/live/80996723/20332/995286.ts
 靖天歡樂台,https://hrtv.118138.xyz/hr/6Z2W5aSp5aix5LmQ.m3u8
 靖天综合台,http://ktpremium.world:2095/live/80996723/20332/918598.ts
 靖天综合台,https://hrtv.118138.xyz/hr/6Z2W5aSp57u85ZCI.m3u8
 靖天育樂台,http://ktpremium.world:2095/live/80996723/20332/918595.ts
 靖天資訊台,http://ktpremium.world:2095/live/80996723/20332/918596.ts
-靖洋戏剧台,http://ktpremium.world:2095/live/80996723/20332/918600.ts
-靖天映画,https://hrtv.118138.xyz/hr/6Z2W5aSp5pig55S7.m3u8
 靖天电影台,https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
-靖天戏剧台,http://ktpremium.world:2095/live/80996723/20332/918585.ts
+靖洋戏剧台,http://ktpremium.world:2095/live/80996723/20332/918600.ts
+龍華偶像,http://ktpremium.world:2095/live/80996723/20332/1029149.ts
+龍華戲劇,http://ktpremium.world:2095/live/80996723/20332/515083.ts
+龍華電影,http://ktpremium.world:2095/live/80996723/20332/918602.ts
+龍華日韓,http://ktpremium.world:2095/live/80996723/20332/948087.ts
+龍華經典,http://ktpremium.world:2095/live/80996723/20332/1029148.ts
+Classica古典音乐台,http://ktpremium.world:2095/live/80996723/20332/995288.ts
 
 🧸少儿频道,#genre#
 CBC Kids Channel,https://amagi-streams.akamaized.net/hls/live/2120483/cbckids/master.m3u8
