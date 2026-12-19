@@ -613,8 +613,8 @@ Classica古典音乐台,http://ktpremium.world:2095/live/80996723/20332/995288.t
 靖天資訊台,http://ktpremium.world:2095/live/80996723/20332/918596.ts
 靖洋戏剧台,http://ktpremium.world:2095/live/80996723/20332/918600.ts
 靖天映画,https://hrtv.118138.xyz/hr/6Z2W5aSp5pig55S7.m3u8
-靖天电影,https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
-靖天戏剧,http://ktpremium.world:2095/live/80996723/20332/918585.ts
+靖天电影台,https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
+靖天戏剧台,http://ktpremium.world:2095/live/80996723/20332/918585.ts
 
 🧸少儿频道,#genre#
 CBC Kids Channel,https://amagi-streams.akamaized.net/hls/live/2120483/cbckids/master.m3u8
