@@ -384,7 +384,6 @@ RTHK 31,http://ktpremium.world:2095/live/80996723/20332/492401.ts
 RTHK 32,https://cdn.qd.je/163189.php?id=rthk32
 RTHK 32,http://ktpremium.world:2095/live/80996723/20332/492402.ts
 RTHK 33,https://cdn.qd.je/163189/rthk33
-RTHK 33,http://ktpremium.world:2095/live/80996723/20332/492403.ts
 TVB Drama,https://cdn.qd.je/163189/tvbd
 TVB Drama,http://cdn5.163189.xyz/163189/tvbd
 TVB Drama,https://amg01868-amg01868c5-tvbanywhere-us-4493.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbdrama-tvbanywhereus/playlist.m3u8
