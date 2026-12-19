@@ -199,8 +199,6 @@ CGTN西语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LST
 风云音乐,http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
 风云音乐,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyyy
 重温经典,http://8.138.7.223/tv/cwjd.php
-重温经典,https://cdn.qd.je/163189/cwjd
-重温经典,https://cdn.qd.je/163189/cwjd2
 重温经典,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cwjd
 CHC家庭影院,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcjt
 CHC家庭影院,http://192.151.150.154/live/chcjt.m3u8
