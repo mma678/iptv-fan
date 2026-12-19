@@ -322,25 +322,34 @@ Astro AEC,https://cdn.qd.je/163189/aec
 Astro AEC,https://cdn3.indevs.in/stream/live/aec/
 Astro AEC,http://cdn5.163189.xyz/163189/aec
 Astro AEC,http://tv.cloudcdn.me:80/live.ts?channelId=132479&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+Astro AEC,http://ktpremium.world:2095/live/80996723/20332/25968.ts
 Astro AOD,https://cdn.qd.je/163189/aod
 Astro AOD,https://cdn3.indevs.in/stream/live/aod/
 Astro AOD,http://cdn5.163189.xyz/163189/aod
 Astro AOD,http://php.jdshipin.com/TVOD/iptv.php?id=aod
 Astro AOD,http://php.jdshipin.com:8880/TVOD/iptv.php?id=aod
 Astro AOD,http://tv.cloudcdn.me:80/live.ts?channelId=132147&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+Astro AOD,http://ktpremium.world:2095/live/80996723/20332/912839.ts
 Astro 欢喜台,https://cdn.qd.je/163189/hxt
 Astro 欢喜台,https://cdn3.indevs.in/stream/live/hxt/
 Astro 欢喜台,http://cdn5.163189.xyz/163189/hxt
+Astro 欢喜台,http://ktpremium.world:2095/live/80996723/20332/25973.ts
 Astro 爱奇艺,https://cdn.qd.je/163189/iqiyi
 Astro 爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
 Astro 爱奇艺,http://cdn5.163189.xyz/163189/iqiyi
+Astro 爱奇艺,http://ktpremium.world:2095/live/80996723/20332/25961.ts
 Astro FAM Times,http://31.43.191.125:8080/restream/restream/34572
 Astro QJ,http://tv.cloudcdn.me:80/live.ts?channelId=133055&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 Astro QJ,http://167.88.62.43:64004/0.ts
+Astro QJ,http://ktpremium.world:2095/live/80996723/20332/25970.ts
 CATCHPLAY电影台,http://167.88.62.43:64003/0.ts
-Channel-5,https://cdn.qd.je/163189/ch5
-Channel-8,https://cdn.qd.je/163189/ch8
-Channel-U,https://cdn.qd.je/163189/chu
+八度空间,http://ktpremium.world:2095/live/80996723/20332/25812.ts
+Channel 5,https://cdn.qd.je/163189/ch5
+Channel 5,http://ktpremium.world:2095/live/80996723/20332/25833.ts
+Channel 8,https://cdn.qd.je/163189/ch8
+Channel 8,http://ktpremium.world:2095/live/80996723/20332/25834.ts
+Channel U,https://cdn.qd.je/163189/chu
+Channel U,http://ktpremium.world:2095/live/80996723/20332/25835.ts
 China Movie Channel,http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/219151
 China Movie Channel,http://103.172.187.30:12000/stream/mytv/null-3/master.m3u8
 China Travel,https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
@@ -407,12 +416,14 @@ TVB亚洲武侠,http://cdn5.163189.xyz/163189/yzwx
 TVB亚洲武侠,http://ktpremium.world:2095/live/80996723/20332/492390.ts
 TVB娱乐新闻台,http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
 TVB娱乐新闻台,https://cdn.qd.je/163189/ylxw
+TVB娱乐新闻台,http://ktpremium.world:2095/live/80996723/20332/918425.ts
 TVB星河-1,https://cdn.qd.je/163189/tvbxh
 TVB星河-1,https://cdn6.cc.cd/163189/tvbxh
 TVB星河-1,http://ktpremium.world:2095/live/80996723/20332/492384.ts
 TVB星河-2,https://cdn.qd.je/163189/tvbxh2
 TVB星河-2,https://cdn3.indevs.in/stream/live/tvbxh/
 TVB星河-2,http://r.jdshipin.com/Voac4
+TVB星河-2http://ktpremium.world:2095/live/80996723/20332/25977.ts
 ViuTV,http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 ViuTV,http://php.jdshipin.com/TVOD/iptv.php?id=viutv2
 ViuTV,http://r.jdshipin.com/TcKr2
@@ -530,6 +541,7 @@ FTV旅游台,http://ktpremium.world:2095/live/80996723/20332/918592.ts
 千禧经典台,https://cdn.qd.je/163189/tvbc
 千禧经典台,http://php.jdshipin.com/smt.php?id=Tvbclassic
 千禧经典台,http://ktpremium.world:2095/live/80996723/20332/945569.ts
+千禧经典台,http://ktpremium.world:2095/live/80996723/20332/25979.ts
 华丽翡翠台,https://cdn3.indevs.in/stream/live/hlt/
 华丽翡翠台,http://php.jdshipin.com/TVOD/iptv.php?id=huali2
 华丽翡翠台,https://cdn.qd.je/163189/hlfct
@@ -547,6 +559,7 @@ TVB经典台,https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
 天映经典,https://cdn.qd.je/163189/ccm2
 天映经典,http://cdn5.163189.xyz/163189/ccm2
 天映经典,http://ktpremium.world:2095/live/80996723/20332/945567.ts
+天映经典,http://ktpremium.world:2095/live/80996723/20332/25982.ts
 天映频道,https://cdn.qd.je/163189/typd2
 天映频道,http://cdn5.163189.xyz/163189/typd2
 天映频道,https://cdn3.indevs.in/stream/live/typd/
@@ -759,6 +772,7 @@ Cinemax Classics,http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
 Cinemax Hits,http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
 CMT,http://23.237.104.106:8080/USA_CMT/index.m3u8
 CNA Originals,https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
+CNA,http://ktpremium.world:2095/live/80996723/20332/25837.ts
 CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
 CNA,https://live1.mediadesk.al/cnatvlive.m3u8
 CNA,https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
