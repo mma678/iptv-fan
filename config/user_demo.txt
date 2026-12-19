@@ -359,10 +359,8 @@ HOY78,https://fast.hidns.vip/163189/hoy78
 HOY78,http://ktpremium.world:2095/live/80996723/20332/492403.ts
 KIX,http://ktpremium.world:2095/live/80996723/20332/1011417.ts
 KIX,https://freem3u.xyz/api/live/play.m3u8?vid=9901
-NOW新闻台,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
 NOW新闻台,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
 NOW新闻台,http://ktpremium.world:2095/live/80996723/20332/1013765.ts
-NOW星影台,https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
 NOW财经台,https://hrtv.118138.xyz/hr/Tk9X6LSi57uP.m3u8
 NOW财经台,http://ktpremium.world:2095/live/80996723/20332/1013766.ts
 NOW直播台,http://ktpremium.world:2095/live/80996723/20332/1013763.ts
