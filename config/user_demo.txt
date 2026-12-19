@@ -457,8 +457,8 @@ Hokka TV,http://ktpremium.world:2095/live/80996723/20332/995282.ts
 八大精彩台,https://hrtv.118138.xyz/hr/5YWr5aSn57K-5b2p.m3u8
 八大精彩台,http://ktpremium.world:2095/live/80996723/20332/995280.ts
 八大综合台,https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8
-爱尔达影剧,https://hrtv.118138.xyz/hr/54ix5bCU6L6-5b2x5Ymn.m3u8
-爱尔达综合,http://ktpremium.world:2095/live/80996723/20332/900865.ts
+ELTA影剧,https://hrtv.118138.xyz/hr/54ix5bCU6L6-5b2x5Ymn.m3u8
+ELTA综合,http://ktpremium.world:2095/live/80996723/20332/900865.ts
 卫视动作,https://hrtv.118138.xyz/hr/5Y2r6KeG5Yqo5L2c.m3u8
 华视,http://ktpremium.world:2095/live/80996723/20332/515017.ts
 华视新闻,https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8
