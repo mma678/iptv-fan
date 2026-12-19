@@ -467,7 +467,7 @@ MNews镜新闻,http://ktpremium.world:2095/live/80996723/20332/903164.ts
 中天新聞,http://ktpremium.world:2095/live/80996723/20332/870539.ts
 中天亚洲台,http://ktpremium.world:2095/live/80996723/20332/877046.ts
 中天亚洲台,,http://ktpremium.world:2095/live/80996723/20332/25987.ts
-中天综合台,http://ktpremium.world:2095/live/80996723/20332/1003299.ts
+中天综合,http://ktpremium.world:2095/live/80996723/20332/1003299.ts
 中视,http://ktpremium.world:2095/live/80996723/20332/515019.ts
 中视新闻,https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8
 中视新闻,http://ktpremium.world:2095/live/80996723/20332/515206.ts
@@ -478,7 +478,7 @@ MNews镜新闻,http://ktpremium.world:2095/live/80996723/20332/903164.ts
 中视经典,http://167.88.62.43:64008/0.ts
 台視,http://ktpremium.world:2095/live/80996723/20332/515021.ts
 台視新聞,http://222.128.55.152:9080/live/ts.m3u8
-台视新闻,https://hrtv.118138.xyz/hr/5Y-w6KeG5paw6Ze7.m3u8
+台視新聞,https://hrtv.118138.xyz/hr/5Y-w6KeG5paw6Ze7.m3u8
 台視新聞,http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8
 台視新聞,http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
 台視新聞,http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
