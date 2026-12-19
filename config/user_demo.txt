@@ -359,6 +359,7 @@ HOY77,http://r.jdshipin.com/sFw4S
 HOY77,https://cdn.qd.je/163189/hoy
 HOY77,https://cdn.qd.je/163189/hoy2
 HOY77,http://ktpremium.world:2095/live/80996723/20332/492391.ts
+HOY77,https://fast.hidns.vip/163189/hoy
 HOY76,https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
 HOY76,https://cdn.qd.je/163189/hoy76
 HOY76,http://ktpremium.world:2095/live/80996723/20332/1029311.ts
@@ -633,7 +634,7 @@ Classica古典音乐台,http://ktpremium.world:2095/live/80996723/20332/995288.t
 靖天电影,https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
 靖天戏剧,http://ktpremium.world:2095/live/80996723/20332/918585.ts
 
-🧸少儿动漫,#genre#
+🧸少儿频道,#genre#
 CBC Kids Channel,https://amagi-streams.akamaized.net/hls/live/2120483/cbckids/master.m3u8
 Cartoon Network Asia,https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
 Cartoonito Asia,http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
@@ -652,7 +653,8 @@ Nick Jr.,https://jmp2.uk/plu-62bdb75c3afd1200079146a6.m3u8
 Nick Jr. Club,https://jmp2.uk/plu-5ddd7cb2cbb9010009b4fe32.m3u8
 Nick Jr. Club,https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8
 Nickelodeon,http://198.58.104.90:8989/nickelodeon/index.m3u8
-Nicktoons (US),http://41.205.93.154/NICKTOONS/index.m3u8
+Nickelodeon,https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
+Nicktoons US,http://41.205.93.154/NICKTOONS/index.m3u8
 Nicktoons Asia,https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8
 Pokémon,https://jmp2.uk/plu-66ebf4a88131f10008b74739.m3u8
 Knowledge Network,https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/index.m3u8
