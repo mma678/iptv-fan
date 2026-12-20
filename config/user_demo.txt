@@ -422,8 +422,8 @@ ViuTV,http://r.jdshipin.com/vSJvl
 ViuTV,https://10.fast.hidns.vip/163189/viu/
 ViuTV,https://cdn.qd.je/163189/viu
 ViuTV,http://ktpremium.world:2095/live/80996723/20332/870528.ts
-ViuTV6,https://cdn.qd.je/163189/viu6
-ViuTV6,http://ktpremium.world:2095/live/80996723/20332/877042.ts
+ViuTVsix,https://cdn.qd.je/163189/viu6
+ViuTVsix,http://ktpremium.world:2095/live/80996723/20332/877042.ts
 美亚电影台,http://ktpremium.world:2095/live/80996723/20332/930001.ts
 三立台湾台,https://hrtv.118138.xyz/hr/5LiJ56uL5Y-w5rm-.m3u8
 三立台湾台,http://ktpremium.world:2095/live/80996723/20332/1003298.ts
