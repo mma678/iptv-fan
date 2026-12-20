@@ -321,10 +321,10 @@ Astro Hua Hee Dai,https://cdn.qd.je/163189/hxt
 Astro Hua Hee Dai,https://cdn3.indevs.in/stream/live/hxt/
 Astro Hua Hee Dai,http://cdn5.163189.xyz/163189/hxt
 Astro Hua Hee Dai,http://ktpremium.world:2095/live/80996723/20332/25973.ts
-iQIYI爱奇艺,https://cdn.qd.je/163189/iqiyi
-iQIYI爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
-iQIYI爱奇艺,http://cdn5.163189.xyz/163189/iqiyi
-iQIYI爱奇艺,http://ktpremium.world:2095/live/80996723/20332/25961.ts
+iQIYI,https://cdn.qd.je/163189/iqiyi
+iQIYI,https://cdn3.indevs.in/stream/live/iqiyi/
+iQIYI,http://cdn5.163189.xyz/163189/iqiyi
+iQIYI,http://ktpremium.world:2095/live/80996723/20332/25961.ts
 Astro FAM Time,http://31.43.191.125:8080/restream/restream/34572
 Astro QJ,http://tv.cloudcdn.me:80/live.ts?channelId=133055&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 Astro QJ,http://167.88.62.43:64004/0.ts
