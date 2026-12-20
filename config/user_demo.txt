@@ -331,6 +331,7 @@ Astro QJ,http://167.88.62.43:64004/0.ts
 Astro QJ,http://ktpremium.world:2095/live/80996723/20332/25970.ts
 CATCHPLAY电影台,http://167.88.62.43:64003/0.ts
 8TV,http://ktpremium.world:2095/live/80996723/20332/25812.ts
+8TV,http://tv.cloudcdn.me:80/live.ts?channelId=132145&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 Channel 5,http://ktpremium.world:2095/live/80996723/20332/25833.ts
 Channel 5,https://cdn.qd.je/163189/ch5
 Channel 8,https://cdn.qd.je/163189/ch8
@@ -406,6 +407,7 @@ TVB亚洲武侠,http://ktpremium.world:2095/live/80996723/20332/492390.ts
 TVB娱乐新闻台,http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
 TVB娱乐新闻台,https://cdn.qd.je/163189/ylxw
 TVB娱乐新闻台,http://ktpremium.world:2095/live/80996723/20332/918425.ts
+TVB娱乐新闻台,http://tv.cloudcdn.me:80/live.ts?channelId=132168&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 TVB星河,https://cdn.qd.je/163189/tvbxh
 TVB星河,https://cdn6.cc.cd/163189/tvbxh
 TVB星河,http://ktpremium.world:2095/live/80996723/20332/492384.ts
@@ -693,6 +695,7 @@ Al Jazeera,https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 BBC Drama,https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
 BBC Drama,https://amg00793-amg00793c41-rakuten-it-5445.playouts.now.amagi.tv/playlist.m3u8
 BBC Earth,https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
+BBC Lifestyle,http://tv.cloudcdn.me:80/live.ts?channelId=132156&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 BBC News,http://tv.cloudcdn.me:80/live.ts?channelId=133067&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 BBC News,http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
 BBC News,https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
@@ -758,8 +761,13 @@ Arirang,http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/
 Arirang,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
 Arirang,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
 Arirang,https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
+Discovery,http://tv.cloudcdn.me:80/live.ts?channelId=132159&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 EBS 1,http://ebsonairios.ebs.co.kr/groundwavetablet500k/tablet500k/playlist.m3u8?zshijd
 EBS 1,https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
+HBO,http://tv.cloudcdn.me:80/live.ts?channelId=132161&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+HBO HitS,http://tv.cloudcdn.me:80/live.ts?channelId=132160&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+HitS Now,http://tv.cloudcdn.me:80/live.ts?channelId=132157&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+Hits Movies,http://tv.cloudcdn.me:80/live.ts?channelId=132162&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 JOJG-DTV,https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8
 KBS Story,http://167.88.62.43:64005/0.ts
 KBS World,https://stream8.cinerama.uz/1448/playlist.m3u8
@@ -838,6 +846,7 @@ Tastemade,https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8
 Tastemade,https://rakutenaa-tm-intl-aus-rakuten-eu-n1gtg.amagi.tv/playlist/rakutenAA-tm-intl-aus-rakuten-eu/playlist.m3u8
 Tastemade,https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8
 Thai PBS,https://live-us1.thaimomo.com/live-as/chThaipbshd-2/playlist.m3u8
+TLC,http://tv.cloudcdn.me:80/live.ts?channelId=132167&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 TRT World,https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
 TRT World,https://tv-trtworld.medya.trt.com.tr/master.m3u8
 True History,https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8
@@ -849,6 +858,7 @@ WildEarth,https://wildearth-plex.amagi.tv/masterR1080p.m3u8
 
 ⚽Sports Channels,#genre#
 ASTRO SPORTS PLUS,http://tv.cloudcdn.me:80/live.ts?channelId=133122&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+ASTRO STADIUM,http://tv.cloudcdn.me:80/live.ts?channelId=132148&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 ASTRO BADMINTON 1,http://tv.cloudcdn.me:80/live.ts?channelId=133049&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 ASTRO BADMINTON 2,http://tv.cloudcdn.me:80/live.ts?channelId=133050&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 ASTRO PREMIER LEAGUE 1,http://tv.cloudcdn.me:80/live.ts?channelId=93739&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
