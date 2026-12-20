@@ -807,7 +807,6 @@ France 24,https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000
 France 24,https://php.946985.filegear-sg.me/mytv265.php?id=NSWD
 Hallmark Movies & More,https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
 HBO Hits East,http://4.30.180.36:8420/hbo2/index.m3u8?token=test
-HBO Movies,http://23.237.104.106:8080/USA_HBO_ZONE/index.m3u8
 HGTV,https://i.mjh.nz/.r/sky-hgtv.m3u8
 History,https://jmp2.uk/plu-5a4d35dfa5c02e717a234f86.m3u8
 History Hit,https://lds-timeline-rakuten.amagi.tv/playlist.m3u8
