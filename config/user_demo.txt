@@ -327,6 +327,7 @@ iQIYI,https://cdn3.indevs.in/stream/live/iqiyi/
 iQIYI,http://cdn5.163189.xyz/163189/iqiyi
 iQIYI,http://ktpremium.world:2095/live/80996723/20332/25961.ts
 Astro FAM Time,http://31.43.191.125:8080/restream/restream/34572
+Astro FAM Time,http://tv.cloudcdn.me:80/live.ts?channelId=133052&uid=10223&deviceMac=00:1A:79:07:07:43
 Astro QJ,http://tv.cloudcdn.me:80/live.ts?channelId=133055&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 Astro QJ,http://167.88.62.43:64004/0.ts
 Astro QJ,http://ktpremium.world:2095/live/80996723/20332/25970.ts
