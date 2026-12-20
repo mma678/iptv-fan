@@ -318,7 +318,6 @@ Astro AOD,http://php.jdshipin.com/TVOD/iptv.php?id=aod
 Astro AOD,http://php.jdshipin.com:8880/TVOD/iptv.php?id=aod
 Astro AOD,http://tv.cloudcdn.me:80/live.ts?channelId=132147&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 Astro AOD,http://ktpremium.world:2095/live/80996723/20332/912839.ts
-Astro Boo,http://tv.cloudcdn.me:80/live.ts?channelId=133064&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 Astro Hua Hee Dai,https://cdn.qd.je/163189/hxt
 Astro Hua Hee Dai,https://cdn3.indevs.in/stream/live/hxt/
 Astro Hua Hee Dai,http://cdn5.163189.xyz/163189/hxt
