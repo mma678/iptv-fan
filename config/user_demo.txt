@@ -355,12 +355,12 @@ HOY78,https://fast.hidns.vip/163189/hoy78
 HOY78,http://ktpremium.world:2095/live/80996723/20332/492403.ts
 KIX,https://freem3u.xyz/api/live/play.m3u8?vid=9901
 KIX,http://ktpremium.world:2095/live/80996723/20332/910940.ts
-Now 新闻台,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
-Now 新闻台,http://ktpremium.world:2095/live/80996723/20332/1013765.ts
-Now 财经台,https://hrtv.118138.xyz/hr/Tk9X6LSi57uP.m3u8
-Now 财经台,http://ktpremium.world:2095/live/80996723/20332/1013766.ts
-Now 直播台,http://ktpremium.world:2095/live/80996723/20332/1013763.ts
-Now 紫金国际台,http://ktpremium.world:2095/live/80996723/20332/910952.ts
+Now NEWS,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
+Now NEWS,http://ktpremium.world:2095/live/80996723/20332/1013765.ts
+Now BNC,https://hrtv.118138.xyz/hr/Tk9X6LSi57uP.m3u8
+Now BNC,http://ktpremium.world:2095/live/80996723/20332/1013766.ts
+Now Direct,http://ktpremium.world:2095/live/80996723/20332/1013763.ts
+Now Jelli,http://ktpremium.world:2095/live/80996723/20332/910952.ts
 PopC,http://ktpremium.world:2095/live/80996723/20332/1011417.ts
 RTHK 31,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk31
 RTHK 31,https://cdn.qd.je/163189/rthk31
