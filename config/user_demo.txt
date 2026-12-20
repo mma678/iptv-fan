@@ -494,9 +494,9 @@ MNews镜新闻,http://ktpremium.world:2095/live/80996723/20332/903164.ts
 民视新闻台，http://ktpremium.world:2095/live/80996723/20332/515191.ts
 民视新闻台，http://ktpremium.world:2095/live/80996723/20332/515192.ts
 民视影剧台,https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
-FTV综艺台,http://ktpremium.world:2095/live/80996723/20332/918590.ts
-FTV旅游台,http://ktpremium.world:2095/live/80996723/20332/918592.ts
-FTV影剧,http://ktpremium.world:2095/live/80996723/20332/918591.ts
+民视影剧台,http://ktpremium.world:2095/live/80996723/20332/918591.ts
+民视综艺台,http://ktpremium.world:2095/live/80996723/20332/918590.ts
+民视旅游台,http://ktpremium.world:2095/live/80996723/20332/918592.ts
 公视戏剧,http://ktpremium.world:2095/live/80996723/20332/515023.ts
 猪哥亮歌厅秀,http://ktpremium.world:2095/live/80996723/20332/918599.ts
 凤凰中文,http://31.43.191.125:8080/restream/restream/34629
