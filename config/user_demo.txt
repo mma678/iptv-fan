@@ -859,7 +859,6 @@ TLC,http://tv.cloudcdn.me:80/live.ts?channelId=132167&uid=10223&deviceMac=00:1A:
 TRT World,https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
 TRT World,https://tv-trtworld.medya.trt.com.tr/master.m3u8
 True History,https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8
-TVS,http://tv.cloudcdn.me:80/live.ts?channelId=132173&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 TVS Hollywood History,https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8
 VH1,http://4.30.180.36:8420/vh1/index.m3u8?token=test
 WaterBear,https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8
