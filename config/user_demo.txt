@@ -179,6 +179,7 @@ CGTN西语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LST
 卫生健康,http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub
 央视台球,http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
 央视台球,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ystq
+央视高网,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gefwq
 央视高网,http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
 女性时尚,http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
 女性时尚,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxss
@@ -278,6 +279,7 @@ CHC影迷电影,http://107.150.60.122/live/chchd.m3u8
 北京卫视,http://218.13.139.26:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 北京卫视,http://107.150.60.122/live/bjwshd.m3u8
 北京卫视,http://60.187.246.195:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+北京文艺,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv2
 北京文艺,http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s2.m3u8
 
 ☘️上海频道,#genre#
@@ -306,31 +308,40 @@ Crunchyroll,https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
 Astro AEC,https://cdn.qd.je/163189/aec
 Astro AEC,https://cdn3.indevs.in/stream/live/aec/
 Astro AEC,http://cdn5.163189.xyz/163189/aec
+Astro AEC,http://50.7.38.210:8072/AEC/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Astro AEC,http://ktpremium.world:2095/live/80996723/20332/25968.ts
 Astro AOD,https://cdn.qd.je/163189/aod
 Astro AOD,https://cdn3.indevs.in/stream/live/aod/
 Astro AOD,http://cdn5.163189.xyz/163189/aod
 Astro AOD,http://php.jdshipin.com/TVOD/iptv.php?id=aod
 Astro AOD,http://php.jdshipin.com:8880/TVOD/iptv.php?id=aod
+Astro AOD,http://50.7.38.210:8072/Aodhd/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Astro AOD,http://ktpremium.world:2095/live/80996723/20332/912839.ts
 Astro Hua Hee Dai,https://cdn.qd.je/163189/hxt
 Astro Hua Hee Dai,https://cdn3.indevs.in/stream/live/hxt/
 Astro Hua Hee Dai,http://cdn5.163189.xyz/163189/hxt
+Astro Hua Hee Dai,http://50.7.38.210:8072/Huahee/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Astro Hua Hee Dai,http://ktpremium.world:2095/live/80996723/20332/25973.ts
 iQIYI,https://cdn.qd.je/163189/iqiyi
 iQIYI,https://cdn3.indevs.in/stream/live/iqiyi/
 iQIYI,http://cdn5.163189.xyz/163189/iqiyi
+iQIYI,http://50.7.38.210:8072/Qiyi/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 iQIYI,http://ktpremium.world:2095/live/80996723/20332/25961.ts
 Astro FAM Time,http://31.43.191.125:8080/restream/restream/34572
 Astro QJ,http://167.88.62.43:64004/0.ts
+Astro QJ,http://50.7.38.210:8072/Quanjia/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Astro QJ,http://ktpremium.world:2095/live/80996723/20332/25970.ts
 CATCHPLAY电影台,http://167.88.62.43:64003/0.ts
+8TV,http://50.7.38.210:8072/TV8/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 8TV,http://ktpremium.world:2095/live/80996723/20332/25812.ts
+Channel 5,http://50.7.38.210:8072/Channel5HD/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Channel 5,http://ktpremium.world:2095/live/80996723/20332/25833.ts
 Channel 5,https://cdn.qd.je/163189/ch5
 Channel 8,https://cdn.qd.je/163189/ch8
+Channel 8,http://50.7.38.210:8072/Channel8HD/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Channel 8,http://ktpremium.world:2095/live/80996723/20332/25834.ts
 Channel U,https://cdn.qd.je/163189/chu
+Channel U,http://50.7.38.210:8072/ChannelU/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Channel U,http://ktpremium.world:2095/live/80996723/20332/25835.ts
 China Movie Channel,http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/219151
 China Movie Channel,http://103.172.187.30:12000/stream/mytv/null-3/master.m3u8
@@ -347,6 +358,7 @@ HOY76,https://cdn.qd.je/163189/hoy76
 HOY76,http://ktpremium.world:2095/live/80996723/20332/1029311.ts
 HOY78,https://cdn.qd.je/163189/hoy78
 HOY78,https://fast.hidns.vip/163189/hoy78
+HOY78,http://50.7.38.210:8072/hoycaijing_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 HOY78,http://ktpremium.world:2095/live/80996723/20332/492403.ts
 KIX,https://freem3u.xyz/api/live/play.m3u8?vid=9901
 KIX,http://ktpremium.world:2095/live/80996723/20332/910940.ts
@@ -360,6 +372,7 @@ PopC,http://ktpremium.world:2095/live/80996723/20332/1011417.ts
 RTHK 31,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk31
 RTHK 31,https://cdn.qd.je/163189/rthk31
 RTHK 31,https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+RTHK 31,http://50.7.38.210:8072/rhk31_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 RTHK 31,http://ktpremium.world:2095/live/80996723/20332/492401.ts
 RTHK 32,https://cdn.qd.je/163189.php?id=rthk32
 RTHK 32,http://ktpremium.world:2095/live/80996723/20332/492402.ts
@@ -384,6 +397,7 @@ TVBJ1,http://line.tivi-one.net:80/play/live.php?extension=ts&mac=00:1A:79:C6:EE:
 TVBJ1,https://amg01868-amg01868c6-tvbanywhere-us-4494.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01868-tvbusa-tvbj1-tvbanywhereus/cb563d1d7e6c648d9cd43a78d4f562c0a65928d80b6c852a6ab454876da64607d1e3b680fd358b785d9f01de6a1a0a080361cf12ce3407c3d56aea173e7d11748498ab6baecc4152edc70d2a2bb37a1f51ff1e6389670674d6f15559d36dfb294757bb5d3f5233dfb95db02300ccd2178a7e7f8ab08c633d2f4756ca0909b7a35da0ffe15511d24e9b874d1cd6311cb4a07af3e265caf2d5469949b94cc945c9d1eedc8750c0a4a2599857b872633f23798ace6c81c52fcdb0e3612d88613b1c511af2b591ff4025914f464efdf1caf166f01e94e64fe46133a84e903de25aee3afa51f7bb0ccac2badb510f3da1d25262229fe8a181fe475cd70bc086cceb5a5fbcc939596cec50824c415f91f9d85a88ce01e4d549e4e4336552aa904188d3a180e7b18444ee4fa0afcfab1e6a6f4a2a3fdc20c8f66cdf3a9379b8de2c2f5d4041dff73faf92cf5c316c5691885bc61641ceb1fb82db1d75cd640b48d763d6551669c2201e1f8f4ca9c04906e7270e967b28e86725924beab92fecd5b88f676befaaad28fe6bfcfb18d3e20ba76a4e3f68d7e63a1242160dba8767092337c04af4c3cb93146361bcada294a5523c147700206ae186b629c9de9a477771c057352e701e03e467bc088f5a0f6a5fc81ac0e2086495393239e9b53a624f7e9abac0ebe8edeb748540e0fbd20b0a046c51910e5f6204a3b7894ab33c4e68735e8530694cb90256309affa7debda558e7bf4195154d3046e9cd4d36633f726719d5857bd24cdd8704a99eb83aa68b8b00408066e36b609fd4cf22fbe580c9410a9c9559186a92a14baf1939d115de7ab7d462ddb50f7a764d414cd1c057f051adda94d3149d29a35d060c8d12de98f1b2db670c99fb2432371a1b166f42492e19b6ded961721786d605b60adfda79ff136561650db4f8015a95a6741392217b6eb19fc89ebede0c1df53fcb65c87202ab2561448bd82ee889e3ccfc956a515aaddcc14dbfb2c688c8c2d3367b790a5affc059547e825a9aeb06e5be5378e68df994b0018c6ef034b580b923aa29b5c2b813b3a29d94831f96f5c73586a3c2c956b689044caf7edf0d1e0c9d9ee1e71783b0de29599a9064186514c310714fdda3bb25c52eaaef3a2b9de7233987325a49878ea5d93380e7a0105d8855b2edfe34d7373307f4b4fa0a5e850b1fab645668af7dfd8885990e8b8c3e0f4be4070b8d38d186891c1145a79c622a3d1e4c3b3d91110c62b4652a9213bcb2b6ea2838d855d14f2da923fe9407e9f245aed4c1f0a5ea7737f7a65c46a35fb64b9f2adcdc89f720eb0237fa26c16817ccb5ebf7c6e8c8a0dc9f4f0a6af16aaf499926d496d3d41f612775c406374629866ce5021b5692cb4d8aea0d5b8fd0f90cd4151622261123c40db18c1f2b147ade061c782aa4da0faf5e78e6d6b69ad1f01273bffd1a7489/197/1280x720_2657019/index.m3u8
 TVBe,http://line.tivi-one.net:80/play/live.php?extension=ts&mac=00:1A:79:C6:EE:76&stream=1495602
 TVBS,https://hrtv.118138.xyz/hr/VFZCUw.m3u8
+TVBS,http://50.7.38.210:8072/tvbs/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 TVBS,http://ktpremium.world:2095/live/80996723/20332/870537.ts
 TVBS亚洲台,http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
 TVBS亚洲台,http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8
@@ -416,6 +430,7 @@ ViuTV,https://10.fast.hidns.vip/163189/viu/
 ViuTV,https://cdn.qd.je/163189/viu
 ViuTV,http://ktpremium.world:2095/live/80996723/20332/870528.ts
 ViuTVsix,https://cdn.qd.je/163189/viu6
+ViuTVsix,http://50.7.38.210:8072/viusix_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 ViuTVsix,http://ktpremium.world:2095/live/80996723/20332/877042.ts
 美亚电影台,http://ktpremium.world:2095/live/80996723/20332/930001.ts
 三立台湾台,https://hrtv.118138.xyz/hr/5LiJ56uL5Y-w5rm-.m3u8
@@ -432,7 +447,8 @@ ViuTVsix,http://ktpremium.world:2095/live/80996723/20332/877042.ts
 客家电视台,http://ktpremium.world:2095/live/80996723/20332/995282.ts
 东森新闻,https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8
 东森新闻,http://ktpremium.world:2095/live/80996723/20332/870544.ts
-东森财经新闻,http://ktpremium.world:2095/live/80996723/20332/515196.ts
+东森财经,http://50.7.38.210:8072/ettvcaijing_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+东森财经,http://ktpremium.world:2095/live/80996723/20332/515196.ts
 东森综合,https://hrtv.118138.xyz/hr/5Lic5qOu57u85ZCI.m3u8
 东森综合,http://ktpremium.world:2095/live/80996723/20332/1003297.ts
 东森戏剧,http://ktpremium.world:2095/live/80996723/20332/1003296.ts
@@ -523,12 +539,14 @@ TVB经典台,https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
 天映经典,https://cdn3.indevs.in/stream/live/ccm/
 天映经典,https://cdn.qd.je/163189/ccm2
 天映经典,http://cdn5.163189.xyz/163189/ccm2
+天映经典,http://50.7.38.210:8072/Celestial2/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 天映经典,http://ktpremium.world:2095/live/80996723/20332/945567.ts
 天映经典,http://ktpremium.world:2095/live/80996723/20332/25982.ts
 天映频道,https://cdn.qd.je/163189/typd2
 天映频道,http://cdn5.163189.xyz/163189/typd2
 天映频道,https://cdn3.indevs.in/stream/live/typd/
 天映频道,http://31.43.191.125:8080/restream/restream/34674
+天映频道,http://50.7.38.210:8072/ctv18_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 天映频道,http://ktpremium.world:2095/live/80996723/20332/910937.ts
 天映频道,http://ktpremium.world:2095/live/80996723/20332/25981.ts
 寰宇新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
