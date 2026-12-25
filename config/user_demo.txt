@@ -738,11 +738,9 @@ CNN,https://jmp2.uk/stvp-ATBD800001VA
 CNN,https://jmp2.uk/stvp-DEBD800001S4
 CNN,https://jmp2.uk/stvp-GBBD8000016N
 CNN,https://jmp2.uk/stvp-CHBD800001D0
-CNN,http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B7:2C:3B&stream=855337&extension=ts
 CNN,http://primep2.tv:826/live/SourPatchKid/nlnE4DVQUs/105877.ts
 CNN,http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/220900
 CNN,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/56588
-CNN,http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/1817
 CNN,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/1347.ts
 CNN,http://mtayeh.ottb.xyz/live/774710333494/659822672281/13442.ts
 CNN,http://211.ogtv.xyz:8080/live/cYn6Y9sb/cb6f3Zq/671669.ts
@@ -773,7 +771,8 @@ SBS,http://1.222.207.80:1935/live/cjbtv/chunklist_w1357270949.m3u8
 SBS Plus,http://167.88.62.43:64006/0.ts
 TV Chosun,http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
 tvN,http://ktpremium.world:2095/live/80996723/20332/1013757.ts
-AT-X（アニメシアターX）,http://167.88.62.43:64001/0.tsMBSニュース,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
+AT-X（アニメシアターX）,http://167.88.62.43:64001/0.ts
+MBSニュース,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
 MBSニュース,http://167.88.62.43:64002/0.ts
 NHK General TV,https://nhk4.mov3.co/hls/nhk.m3u8
 NHK World Premium,https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
