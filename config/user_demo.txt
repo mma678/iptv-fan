@@ -706,6 +706,7 @@ MTV Classic,https://jmp2.uk/plu-654100b4bdf3cf0008aa49c7.m3u8
 MTV Live,http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 MTV,http://23.237.104.106:8080/USA_MTV/index.m3u8
 National Geographic,http://198.58.104.90:8989/natgeo/index.m3u8
+National Geographic,http://167.88.62.43:64010/0.ts
 National Geographic Wild,http://198.58.104.90:8989/natgeowild/index.m3u8
 NBC News Now,https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
 NBC News Now,https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001
