@@ -319,10 +319,10 @@ Astro Hua Hee Dai,https://cdn.qd.je/163189/hxt
 Astro Hua Hee Dai,https://cdn3.indevs.in/stream/live/hxt/
 Astro Hua Hee Dai,http://cdn5.163189.xyz/163189/hxt
 Astro Hua Hee Dai,http://50.7.38.210:8072/Huahee/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-iQIYI,https://cdn.qd.je/163189/iqiyi
-iQIYI,https://cdn3.indevs.in/stream/live/iqiyi/
-iQIYI,http://cdn5.163189.xyz/163189/iqiyi
-iQIYI,http://50.7.38.210:8072/Qiyi/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+iQIYI爱奇艺,https://cdn.qd.je/163189/iqiyi
+iQIYI爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
+iQIYI爱奇艺,http://cdn5.163189.xyz/163189/iqiyi
+iQIYI爱奇艺,http://50.7.38.210:8072/Qiyi/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Astro FAM Time,http://31.43.191.125:8080/restream/restream/34572
 Astro QJ,http://167.88.62.43:64004/0.ts
 Astro QJ,http://50.7.38.210:8072/Quanjia/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
