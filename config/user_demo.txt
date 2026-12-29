@@ -633,7 +633,6 @@ Cinemax Classics,http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
 Cinemax Hits,http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
 CMT,http://23.237.104.106:8080/USA_CMT/index.m3u8
 CNA Originals,https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
-CNA,http://ktpremium.world:2095/live/80996723/20332/25837.ts
 CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
 CNA,https://live1.mediadesk.al/cnatvlive.m3u8
 CNA,https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
@@ -644,7 +643,6 @@ CNN,https://jmp2.uk/stvp-GBBD8000016N
 CNN,https://jmp2.uk/stvp-CHBD800001D0
 CNN,http://primep2.tv:826/live/SourPatchKid/nlnE4DVQUs/105877.ts
 CNN,http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/220900
-CNN,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/56588
 CNN,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/1347.ts
 CNN,http://mtayeh.ottb.xyz/live/774710333494/659822672281/13442.ts
 CNN,http://211.ogtv.xyz:8080/live/cYn6Y9sb/cb6f3Zq/671669.ts
@@ -674,7 +672,6 @@ Mnet,http://167.88.62.43:64015/0.ts
 SBS,http://1.222.207.80:1935/live/cjbtv/chunklist_w1357270949.m3u8
 SBS Plus,http://167.88.62.43:64006/0.ts
 TV Chosun,http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
-tvN,http://ktpremium.world:2095/live/80996723/20332/1013757.ts
 AT-X（アニメシアターX）,http://167.88.62.43:64001/0.ts
 MBSニュース,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
 MBSニュース,http://167.88.62.43:64002/0.ts
@@ -775,22 +772,3 @@ Women's Sports Network,https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Netwo
 Red Bull TV,https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8
 Red Bull TV,https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 
-🏛经典剧场,#genre#
-笑傲江湖,https://live.ottiptv.cc/huya/26355790
-笑傲江湖,https://live.metshop.top/huya/23865142
-天龙八部,https://live.ottiptv.cc/huya/20985816
-天龙八部,https://live.ottiptv.cc/yy/1351814644
-鹿鼎记,https://live.ottiptv.cc/yy/28265277
-仙剑奇侠传,https://live.ottiptv.cc/yy/1382749903
-西游记,http://173.208.234.146/live/vlxyj.m3u8
-西游记,https://live.ottiptv.cc/huya/26355861
-西游记,http://live.ottiptv.cc/huya/20985836
-西游记,https://lbds.us.ci/26355861
-三国演义,https://live.ottiptv.cc/huya/11602081
-水浒传,http://173.208.234.146/live/vlshz.m3u8
-水浒传,http://live.ottiptv.cc/huya/26355860
-水浒传,https://live.ottiptv.cc/yy/1353873252
-新白娘子传奇,https://live.ottiptv.cc/yy/1354490667
-封神榜,https://live.metshop.top/huya/29465849
-闯关东,http://173.208.234.146/live/lbchuangguandong.m3u8
-射雕英雄传,https://live.metshop.top/huya/23824164
