@@ -271,16 +271,16 @@ CHC影迷电影,http://107.150.60.122/live/chchd.m3u8
 广州综合,http://r.jdshipin.com/snhya
 
 ☘️北京频道,#genre#
-北京纪实8K,http://107.150.60.122/live/btv3.m3u8
-北京纪实8K,http://198.204.228.26/live/btv3.m3u8
-北京纪实8K,http://120.76.248.139/live/bfgd/4200000113.m3u8
+纪实科教,http://107.150.60.122/live/btv3.m3u8
+纪实科教,http://198.204.228.26/live/btv3.m3u8
+纪实科教,http://120.76.248.139/live/bfgd/4200000113.m3u8
 北京卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd
 北京卫视,http://123.160.235.204:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 北京卫视,http://218.13.139.26:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 北京卫视,http://107.150.60.122/live/bjwshd.m3u8
 北京卫视,http://60.187.246.195:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
-北京文艺,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv2
-北京文艺,http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s2.m3u8
+BRTV文艺,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv2
+BRTV文艺,http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s2.m3u8
 
 ☘️上海频道,#genre#
 新闻综合,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=shxwhd
