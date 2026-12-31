@@ -339,11 +339,8 @@ Astro QJ,http://50.7.38.210:8072/Quanjia/playlist.m3u8?tid=mc2ccf10825296&ct=117
 Astro QJ,https://cdn3.indevs.in/stream/live/qj/
 ASTRO QJ,http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzE2Ny44OC42Mi40Mzo2NDAwNC8wLnRz&key=888
 CATCHPLAY电影台,http://167.88.62.43:64003/0.ts
-CatchPlay电影台,mitv://generationnexxxt.com:19806/2dccaec60f0e418d82d2d0bb09f0c4a8
 美亚电影台,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhv12Jpb1nH2BAZivVR3zHlg
-美亚电影台,http://iptv.4666888.xyz/iptv2A.php?id=30
 8TV,http://50.7.38.210:8072/TV8/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-8TV,https://cdn6.cc.cd/163189/8tv
 Channel 5,http://50.7.38.210:8072/Channel5HD/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 Channel 5,https://cdn.qd.je/163189/ch5
 Channel 8,https://cdn.qd.je/163189/ch8
