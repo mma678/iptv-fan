@@ -339,7 +339,9 @@ Astro QJ,http://50.7.38.210:8072/Quanjia/playlist.m3u8?tid=mc2ccf10825296&ct=117
 Astro QJ,https://cdn3.indevs.in/stream/live/qj/
 ASTRO QJ,http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzE2Ny44OC42Mi40Mzo2NDAwNC8wLnRz&key=888
 CATCHPLAY电影台,http://167.88.62.43:64003/0.ts
+CatchPlay电影台,mitv://generationnexxxt.com:19806/2dccaec60f0e418d82d2d0bb09f0c4a8
 美亚电影台,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhv12Jpb1nH2BAZivVR3zHlg
+美亚电影台,http://iptv.4666888.xyz/iptv2A.php?id=30
 8TV,http://50.7.38.210:8072/TV8/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 8TV,https://cdn6.cc.cd/163189/8tv
 Channel 5,http://50.7.38.210:8072/Channel5HD/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
@@ -357,8 +359,8 @@ HOY77,http://r.jdshipin.com/sFw4S
 HOY77,https://cdn.qd.je/163189/hoy
 HOY77,https://cdn.qd.je/163189/hoy2
 HOY77,https://fast.hidns.vip/163189/hoy
-HOY76,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhk2uu1uz4Avi5j7raxqZaOc
 HOY77,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twho9ljFjS4RiLMt7Do3SDol8
+HOY76,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhk2uu1uz4Avi5j7raxqZaOc
 HOY76,https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
 HOY76,https://cdn.qd.je/163189/hoy76
 HOY78,https://cdn.qd.je/163189/hoy78
@@ -366,10 +368,13 @@ HOY78,https://fast.hidns.vip/163189/hoy78
 HOY78,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhgBi-B_r2jQiI5K7c29zilo
 HOY78,http://50.7.38.210:8072/hoycaijing_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 KIX,https://freem3u.xyz/api/live/play.m3u8?vid=9901
-Now NEWS,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
-Now BNC,https://hrtv.118138.xyz/hr/Tk9X6LSi57uP.m3u8
-now 新闻台 F,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhjUMrDUo4ILECaouqolclxg
+KIX,http://31.43.191.125:8080/restream/restream/34598
+KIX,http://aktv-stream.m16tv.cfd/stream/aktv3/kix/AKTV.m3u8
+KIX,http://aktv.top/AKTV/live/aktv3/kix/AKTV.m3u8
+now NEWS,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
 now NEWS,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhq5xQ3QYQsoSTq5Dm_1Pphs
+now 新闻台 F,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhjUMrDUo4ILECaouqolclxg
+now BNC,https://hrtv.118138.xyz/hr/Tk9X6LSi57uP.m3u8
 now BNC,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhhTg69y0979U-ieV1nv96w0
 now 直播,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhm0isx4b-wEf4Yk6zEFwxbI
 now 爆谷,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhopB83MEh0tkuAynWwmqid8
@@ -638,6 +643,7 @@ The LEGO Channel,https://dltiqboxjw21d.cloudfront.net/index.m3u8
 Tiny Pop,https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
 Toon Googles Junior,https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8
 Zoo Moo,https://zoomoo-samsungau.amagi.tv/playlist.m3u8
+浙江少儿频道,http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 浙江少儿频道,rtmp://splay-qukan.cztv.com/live/1792055184232041?auth_key=1886663369-8067bfcb3c684fe98dc7e8ab4b018582-0-3adb461e15e39f56e7a75b9b7f80377d
 卡酷少儿,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btvkk
 卡酷少儿,http://198.204.228.26/live/btvkk.m3u8
