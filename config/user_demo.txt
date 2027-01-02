@@ -602,16 +602,22 @@ myTV SUPER 18,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhkWpCpJCGTKhMCdrSNR
 靖天电影台,https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
 龍華偶像,https://8.fast.hidns.vip/163189/lhox
 龍華偶像,https://cdn.qd.je/163189/lhox
+龍華偶像,http://cdn5.163189.xyz/163189/lhox
 龍華戲劇,https://8.fast.hidns.vip/163189/lhxj
 龍華戲劇,https://cdn.qd.je/163189/lhxj
+龍華戲劇,http://cdn5.163189.xyz/163189/lhxj
 龍華電影,https://8.fast.hidns.vip/163189/lhdy
 龍華電影,https://cdn.qd.je/163189/lhdy
+龍華電影,http://cdn5.163189.xyz/163189/lhdy
 龍華洋片,https://8.fast.hidns.vip/163189/lhyp
 龍華洋片,https://cdn.qd.je/163189/lhyp
+龍華洋片,http://cdn5.163189.xyz/163189/lhyp
 龍華日韓,https://8.fast.hidns.vip/163189/lhrh
 龍華日韓,https://cdn.qd.je/163189/lhrh
+龍華日韓,http://cdn5.163189.xyz/163189/lhrh
 龍華經典,https://8.fast.hidns.vip/163189/lhjd
 龍華經典,https://cdn.qd.je/163189/lhjd
+龍華經典,http://cdn5.163189.xyz/163189/lhjd
 
 🧸少儿频道,#genre#
 CBC Kids Channel,https://amagi-streams.akamaized.net/hls/live/2120483/cbckids/master.m3u8
@@ -662,6 +668,8 @@ Zoo Moo,https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 嘉佳卡通,http://192.151.150.154/live/gdjjkt.m3u8
 龍華卡通,https://8.fast.hidns.vip/163189/lhkt
 龍華卡通,https://cdn.qd.je/163189/lhkt
+龍華卡通,https://cdn.qd.je/163189.php?id=lhkt
+龍華卡通,http://cdn5.163189.xyz/163189/lhkt
 TVB少儿,https://hrtv.118138.xyz/hr/VFZC5bCR5YS_.m3u8
 
 🇨🇦Canada,#genre#
